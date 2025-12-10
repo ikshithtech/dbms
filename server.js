@@ -269,12 +269,8 @@ function scheduleOrderStatusUpdate(orderId, customerId, deliverySpeed) {
             );
             console.log(`✅ Order ${orderId} marked as delivered at ${getLocalDateTime()}`);
 
-            // Update in CSV files
-            if (isNewCustomer(customerId)) {
-                updateOrderStatusInCSV(NEW_CUSTOMERS_CSV, orderId, 'delivered');
-            } else {
-                updateOrderStatusInCSV(OLD_CUSTOMERS_CSV, orderId, 'delivered');
-            }
+            // Update in CSV files removed for cloud deployment
+
         } catch (error) {
             console.error(`❌ Failed to update order ${orderId} status:`, error.message);
         }
@@ -465,15 +461,7 @@ app.post('/api/customers', async (req, res) => {
         const customerId = result.insertId;
 
         // Append to new.csv for new customer tracking
-        appendToNewCustomersCSV({
-            customer_id: customerId,
-            name: name,
-            phone: phone,
-            password: password,
-            address: address || '',
-            floor_number: floor_number || '',
-            signup_date: getLocalDate()
-        });
+        // Customer created in DB. CSV writing removed for cloud deployment.
 
         res.status(201).json({
             message: 'Customer created successfully',
@@ -516,27 +504,34 @@ app.post('/api/customers/login', async (req, res) => {
             return res.status(401).json({ error: 'Incorrect password' });
         }
 
-        // Calculate order count from new.csv (or DB if column exists)
+        // Calculate order count from DB directly
         let orderCount = 0;
         let orderHistory = [];
         try {
-            if (fs.existsSync(NEW_CUSTOMERS_CSV)) {
-                const content = fs.readFileSync(NEW_CUSTOMERS_CSV, 'utf8');
-                const lines = content.split(/\r?\n/).filter(line => line.trim());
-                for (let i = 1; i < lines.length; i++) {
-                    const fields = parseCSVLine(lines[i]);
-                    // Check by ID or Phone (since we have customer object from DB)
-                    // field[0] is ID, field[2] is Phone
-                    if (fields[0] === String(customer['#'] || customer.customer_id) || fields[2] === (customer.Phone || customer.phone)) {
-                        const historyStr = fields[fields.length - 1]; // Last field is order_history
-                        if (historyStr && historyStr.startsWith('[')) {
-                            orderHistory = JSON.parse(historyStr);
-                            orderCount = orderHistory.length;
-                        }
-                        break;
-                    }
-                }
+            const custId = customer['#'] || customer.customer_id;
+            
+            // 1. Get new orders
+            const [newOrders] = await promisePool.query(
+                'SELECT * FROM orders WHERE customer_id = ?', 
+                [custId]
+            );
+            
+            // 2. Get legacy orders (if table exists)
+            let legacyOrders = [];
+            try {
+                const [lOrders] = await promisePool.query(
+                    'SELECT * FROM order_history WHERE user_id = ?',
+                    [custId]
+                );
+                legacyOrders = lOrders;
+            } catch (e) {
+                // Table might not exist, ignore
             }
+            
+            // Combine
+            orderHistory = [...newOrders, ...legacyOrders];
+            orderCount = orderHistory.length;
+            
         } catch (e) {
             console.error('Error calculating order count for login:', e);
         }
@@ -598,49 +593,8 @@ app.get('/api/orders/customer/:customerId', async (req, res) => {
             // order_history table might not exist
         }
 
-        // Also check CSV files for order history
-        let csvOrders = [];
-
-        // Check new.csv first
-        try {
-            if (fs.existsSync(NEW_CUSTOMERS_CSV)) {
-                console.log(`   Reading new.csv from ${NEW_CUSTOMERS_CSV}`);
-                const content = fs.readFileSync(NEW_CUSTOMERS_CSV, 'utf8');
-                const lines = content.split(/\r?\n/).filter(line => line.trim());
-                for (let i = 1; i < lines.length; i++) {
-                    const fields = parseCSVLine(lines[i]);
-                    // console.log(`   Checking customer ${fields[0]}`); // Commented out to reduce noise
-                    if (fields[0] === String(customerId)) {
-                        console.log(`   Found customer ${customerId} in new.csv`);
-                        // Found customer - parse order_history JSON
-                        // The order_history is the LAST field
-                        const orderHistoryStr = fields[fields.length - 1] || '[]';
-                        console.log(`   Raw order history string: ${orderHistoryStr}`);
-                        try {
-                            const orders = JSON.parse(orderHistoryStr);
-                            orders.forEach(order => {
-                                csvOrders.push({
-                                    order_id: order.order_id,
-                                    customer_id: customerId,
-                                    order_date: order.date,
-                                    total_amount: order.total,
-                                    status: order.status,
-                                    delivery_speed: order.delivery_type
-                                });
-                            });
-                            console.log(`   new.csv: ${orders.length} orders found`);
-                        } catch (e) {
-                            console.log(`   new.csv parse error: ${e.message} for string: ${orderHistoryStr}`);
-                        }
-                        break;
-                    }
-                }
-            } else {
-                console.log('   new.csv does not exist');
-            }
-        } catch (e) {
-            console.log(`   new.csv read error: ${e.message}`);
-        }
+        // CSV reading logic removed for cloud deployment
+        const csvOrders = [];
 
         // Combine all sources and deduplicate by order_id
         const allOrders = [...ordersRows, ...historyRows, ...csvOrders];
@@ -684,38 +638,8 @@ app.post('/api/orders', async (req, res) => {
 
         await connection.commit();
 
-        // Create order info for CSV tracking
-        const orderInfo = {
-            order_id: order_id,
-            date: getLocalDate(),
-            total: total_amount,
-            status: 'pending',
-            delivery_type: delivery_speed || 'standard'
-        };
+        // CSV updates removed for cloud deployment
 
-        // Update order history in appropriate CSV
-        if (isNewCustomer(customer_id)) {
-            updateOrderHistoryInCSV(NEW_CUSTOMERS_CSV, customer_id, orderInfo, true);
-
-            // Also save full order details to new_order.csv
-            appendToNewOrdersCSV({
-                order_id: order_id,
-                customer_id: customer_id,
-                order_date: getLocalDate(),
-                items: items,
-                total_amount: total_amount,
-                payment_method: payment_method || 'cod',
-                delivery_speed: delivery_speed || 'standard',
-                status: 'pending'
-            });
-        } else {
-            // For old customers, try to update customers.csv (if has order_history column)
-            // If not found, just log it
-            const updated = updateOrderHistoryInCSV(OLD_CUSTOMERS_CSV, customer_id, orderInfo, false);
-            if (!updated) {
-                console.log(`ℹ️ Customer ${customer_id} order history not tracked (old customer without order_history column)`);
-            }
-        }
 
         // Schedule auto-status update to "delivered"
         const speed = delivery_speed || 'standard';
