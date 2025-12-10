@@ -1,0 +1,18 @@
+-- Add address and floor_number columns to customers table
+USE beauty_db;
+
+-- Add address columns if they don't exist
+ALTER TABLE customers ADD COLUMN IF NOT EXISTS address TEXT;
+ALTER TABLE customers ADD COLUMN IF NOT EXISTS floor_number VARCHAR(20);
+
+-- Update existing customers with addresses from CSV data
+-- Using Office Address and Residence Address from original CSV
+
+-- Set default addresses for existing customers if null
+UPDATE customers 
+SET address = CONCAT('Bangalore, Karnataka - 560076'),
+    floor_number = FLOOR(1 + RAND() * 10)
+WHERE address IS NULL;
+
+-- Verify changes
+SELECT customer_id, `Customer Name`, Phone, address, floor_number FROM customers LIMIT 10;

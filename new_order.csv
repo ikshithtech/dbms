@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,items,total_amount,payment_method,delivery_speed,status
+
+12,60,10/12/2025,"[{""product_id"":1190529,""product_name"":""Sugar Lip Balm Sunscreen SPF 15"",""quantity"":2,""unit_price"":24},{""product_id"":2172310,""product_name"":""Radiant Creamy Concealer"",""quantity"":1,""unit_price"":30}]",78,cod,standard,pending
+13,63,10/12/2025,"[{""product_id"":1873231,""product_name"":""After-Sun Milk Soothing Body Lotion"",""quantity"":1,""unit_price"":28},{""product_id"":2204725,""product_name"":""After Sun Body Soother"",""quantity"":1,""unit_price"":25}]",53,cod,standard,pending
+14,64,10/12/2025,"[{""product_id"":899393,""product_name"":""Blush"",""quantity"":1,""unit_price"":30},{""product_id"":1393693,""product_name"":""24/7 Glide-On Eye Pencil"",""quantity"":1,""unit_price"":22},{""product_id"":2172310,""product_name"":""Radiant Creamy Concealer"",""quantity"":1,""unit_price"":30}]",82,cod,standard,pending
+15,65,10/12/2025,"[{""product_id"":929778,""product_name"":""Brow Powder Duo"",""quantity"":1,""unit_price"":23},{""product_id"":2086759,""product_name"":""Precisely, My Brow Pencil Ultra Fine Shape & Define"",""quantity"":1,""unit_price"":24}]",47,cod,standard,pending

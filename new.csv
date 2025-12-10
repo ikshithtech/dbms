@@ -1,0 +1,5 @@
+customer_id,name,phone,password,address,floor_number,signup_date,order_history
+60,Alina Jame,9921678201,asdf@1234,"Kormongala Circle, Bangalore",8th,10/12/2025,"[{""order_id"":12,""date"":""10/12/2025"",""total"":78,""status"":""delivered"",""delivery_type"":""standard""}]"
+63,Rinku,123465979467,asdf12,Asdfdns,4,10/12/2025,"[{""order_id"":13,""date"":""10/12/2025"",""total"":53,""status"":""pending"",""delivery_type"":""standard""}]"
+64,a,9999999999,pass123,ghar,1,10/12/2025,"[{""order_id"":14,""date"":""10/12/2025"",""total"":82,""status"":""pending"",""delivery_type"":""standard""}]"
+65,Soumyadip Hazra,08975541876,asdf@1234,"Kormongala Circle, Bangalore",8th,10/12/2025,"[{""order_id"":15,""date"":""10/12/2025"",""total"":47,""status"":""pending"",""delivery_type"":""standard""}]"

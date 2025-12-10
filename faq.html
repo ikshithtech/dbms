@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>myBeauty - Frequently Asked Questions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Reusing premium theme from index.html */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        :root {
+            --primary: #667eea;
+            --secondary: #764ba2;
+            --accent: #ec4899;
+            --dark: #0f172a;
+            --light: #f8fafc;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #fff, #ec4899, #667eea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            cursor: pointer;
+        }
+
+        .btn-header {
+            margin-left: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+        }
+
+        .btn-header:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* FAQ CONTENT */
+        .faq-container {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .page-title {
+            text-align: center;
+            font-size: 48px;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #fff, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .page-subtitle {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 50px;
+            font-size: 18px;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 200px;
+            /* Approximate max height */
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        /* FOOTER */
+        .footer-simple {
+            text-align: center;
+            padding: 40px;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 14px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 80px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo" onclick="location.href='index.html'">myBeauty</div>
+        <div>
+            <a href="shop.html" class="btn-header">Shop Now</a>
+            <a href="contact.html" class="btn-header">Contact Us</a>
+        </div>
+    </header>
+
+    <div class="faq-container">
+        <h1 class="page-title">Frequently Asked Questions</h1>
+        <p class="page-subtitle">Everything you need to know about myBeauty</p>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                How fast is "Instant Delivery"?
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                Our Instant Delivery service guarantees your products arrive within 15 minutes of placing your order!
+                This service is available for selected locations in Bangalore.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Are your products 100% authentic?
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                Absolutely! We source all our products directly from authorized brands and distributors. We have a
+                strict zero-tolerance policy against counterfeits.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                What is your return policy?
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                We accept returns for damaged or incorrect items within 7 days of delivery. Due to hygiene reasons,
+                unsealed makeup and skincare products cannot be returned.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Do you offer Cash on Delivery (COD)?
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                Yes, we offer Cash on Delivery (COD) for all orders up to ₹5,000. You can also pay via UPI, Credit/Debit
+                Cards, or Net Banking.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                How can I track my order?
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                Once you place an order, you can track it in real-time from the "My Orders" section in your Profile.
+                You'll also receive SMS updates.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Do you ship outside Bangalore?
+                <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-answer">
+                No, we only ship within Bangalore.
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-simple">
+        &copy; 2024 myBeauty. All rights reserved. | <a href="privacy.html">Privacy Policy</a>
+    </div>
+
+    <script>
+        // Simple accordion logic
+        const items = document.querySelectorAll('.faq-item');
+        items.forEach(item => {
+            item.querySelector('.faq-question').addEventListener('click', () => {
+                // Close others
+                items.forEach(other => {
+                    if (other !== item) other.classList.remove('active');
+                });
+                // Toggle current
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+
+</body>
+
+</html>

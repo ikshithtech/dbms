@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>myBeauty | Shop All Products</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --primary: #8b5cf6;
+      --primary-dark: #7c3aed;
+      --secondary: #ec4899;
+      --accent: #06b6d4;
+      --bg: #fafafa;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --radius-xl: 18px;
+      --radius-full: 999px;
+      --shadow-soft: 0 10px 40px rgba(139, 92, 246, 0.1);
+      --shadow-hover: 0 20px 50px rgba(139, 92, 246, 0.2);
+      --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #ec4899 100%);
+      --gradient-accent: linear-gradient(135deg, #06b6d4, #8b5cf6);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    .app {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    /* HEADER - Glassmorphism */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 8px 32px rgba(139, 92, 246, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      position: sticky;
+      top: 8px;
+      z-index: 40;
+      transition: all 0.3s ease;
+    }
+
+    header:hover {
+      box-shadow: 0 12px 40px rgba(139, 92, 246, 0.15);
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      cursor: pointer;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      transition: transform 0.3s ease;
+    }
+
+    .logo:hover {
+      transform: scale(1.05);
+    }
+
+    .header-subtitle {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .btn-header-cart {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: white;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .btn-header-cart:hover {
+      background: var(--gradient-primary);
+      border-color: transparent;
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+    }
+
+    .cart-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #ef4444, #f97316);
+      color: white;
+      font-size: 10px;
+      font-weight: 700;
+      min-width: 18px;
+      height: 18px;
+      line-height: 18px;
+      text-align: center;
+      border-radius: 50%;
+      margin-left: -5px;
+      border: 2px solid white;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.1);
+      }
+    }
+
+    main {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 850px) {
+      main {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    /* FILTER SIDEBAR */
+
+    .sidebar {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 14px 14px 16px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid #e5e7eb;
+      font-size: 13px;
+      position: sticky;
+      top: 76px;
+      align-self: flex-start;
+    }
+
+    .sidebar h2 {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .sidebar p {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .sidebar-section {
+      margin-bottom: 12px;
+    }
+
+    .sidebar-section-title {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      border-radius: 999px;
+      border: 1px solid #d1d5db;
+      padding: 4px 9px;
+      font-size: 11px;
+      cursor: pointer;
+      background: #f9fafb;
+      color: #4b5563;
+    }
+
+    .chip.active {
+      background: #fee2e2;
+      border-color: #fecaca;
+      color: #b91c1c;
+    }
+
+    .sidebar select,
+    .sidebar input {
+      width: 100%;
+      padding: 6px 8px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-size: 12px;
+      background: #f9fafb;
+    }
+
+    .price-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .reset-btn {
+      margin-top: 6px;
+      width: 100%;
+      border-radius: 999px;
+      border: none;
+      padding: 7px 10px;
+      font-size: 12px;
+      background: #f3f4f6;
+      cursor: pointer;
+    }
+
+    .reset-btn:hover {
+      background: #e5e7eb;
+    }
+
+    /* CONTENT */
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .toolbar {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border: 1px solid #e5e7eb;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-left {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .toolbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .toolbar-right select {
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      border: 1px solid var(--border);
+      background: #f9fafb;
+    }
+
+    .toolbar-search {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 9px;
+      border-radius: 999px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+      flex: 1;
+      max-width: 260px;
+    }
+
+    .toolbar-search input {
+      border: none;
+      outline: none;
+      background: transparent;
+      font-size: 12px;
+      flex: 1;
+    }
+
+    /* GRID */
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .product-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 14px;
+      border: 1px solid rgba(139, 92, 246, 0.1);
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--gradient-primary);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(139, 92, 246, 0.15);
+      border-color: rgba(139, 92, 246, 0.3);
+    }
+
+    .product-card:hover::before {
+      opacity: 1;
+    }
+
+    .product-brand {
+      font-size: 11px;
+      color: #6b7280;
+      font-weight: 600;
+    }
+
+    .product-name {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .product-category {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #6b7280;
+    }
+
+    .stars {
+      font-size: 11px;
+      color: #f97316;
+      margin-right: 4px;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 4px;
+    }
+
+    .price-main {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .btn-add {
+      border-radius: 999px;
+      border: none;
+      padding: 8px 14px;
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--gradient-primary);
+      color: #ffffff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn-add:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(139, 92, 246, 0.4);
+    }
+
+    .empty-state {
+      margin-top: 10px;
+      padding: 14px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 1px dashed #d1d5db;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* CART DRAWER */
+
+    .cart-drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.35);
+      display: none;
+      align-items: stretch;
+      justify-content: flex-end;
+      z-index: 50;
+    }
+
+    .cart-drawer-backdrop.open {
+      display: flex;
+    }
+
+    .cart-drawer {
+      width: min(360px, 100%);
+      background: #f9fafb;
+      border-left: 1px solid rgba(209, 213, 219, 0.8);
+      box-shadow: -12px 0 30px rgba(15, 23, 42, 0.25);
+      display: flex;
+      flex-direction: column;
+      max-height: 100vh;
+    }
+
+    .cart-header {
+      padding: 14px 16px;
+      border-bottom: 1px solid rgba(209, 213, 219, 0.8);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffff;
+    }
+
+    .cart-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .cart-close-btn {
+      border-radius: 999px;
+      border: none;
+      width: 28px;
+      height: 28px;
+      font-size: 16px;
+      line-height: 1;
+      cursor: pointer;
+      background: #f3f4f6;
+    }
+
+    .cart-body {
+      padding: 10px 16px 12px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .cart-empty {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px;
+      border-radius: 14px;
+      background: #ffffff;
+      border: 1px solid rgba(229, 231, 235, 0.9);
+      margin-bottom: 8px;
+      font-size: 12px;
+    }
+
+    .cart-item-name {
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .cart-item-brand {
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .cart-item-qty {
+      font-size: 11px;
+      color: #6b7280;
+    }
+
+    .cart-item-controls {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+    }
+
+    .cart-qty-buttons {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      border: 1px solid #e5e7eb;
+      overflow: hidden;
+    }
+
+    .cart-qty-buttons button {
+      border: none;
+      background: #f9fafb;
+      padding: 3px 8px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .cart-qty-buttons span {
+      padding: 0 8px;
+      font-size: 12px;
+    }
+
+    .cart-remove-btn {
+      border: none;
+      background: none;
+      font-size: 11px;
+      color: #ef4444;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .cart-footer {
+      border-top: 1px solid rgba(209, 213, 219, 0.8);
+      padding: 10px 16px 12px;
+      background: #ffffff;
+    }
+
+    .cart-summary-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .cart-summary-label {
+      color: #6b7280;
+    }
+
+    .cart-summary-value {
+      font-weight: 600;
+    }
+
+    .cart-options {
+      margin-top: 6px;
+      margin-bottom: 6px;
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .cart-option label {
+      display: block;
+      margin-bottom: 3px;
+      color: #4b5563;
+    }
+
+    .cart-option select {
+      width: 100%;
+      padding: 6px 8px;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+      background: #f9fafb;
+      font-size: 12px;
+    }
+
+    .checkout-btn {
+      margin-top: 8px;
+      width: 100%;
+      border-radius: 999px;
+      border: none;
+      padding: 14px 12px;
+      background: linear-gradient(135deg, #667eea, #764ba2, #ec4899);
+      background-size: 200% 200%;
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(139, 92, 246, 0.4);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      animation: gradientMove 3s ease infinite;
+    }
+
+    @keyframes gradientMove {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    .checkout-btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transition: left 0.5s ease;
+    }
+
+    .checkout-btn:hover::before {
+      left: 100%;
+    }
+
+    .checkout-btn:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 15px 40px rgba(139, 92, 246, 0.5);
+    }
+
+    .checkout-btn:active {
+      transform: scale(0.98);
+    }
+
+    .checkout-note {
+      margin-top: 6px;
+      font-size: 10px;
+      color: #6b7280;
+    }
+
+    /* Toast Notifications */
+    .toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 16px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+      z-index: 1000;
+      opacity: 0;
+      transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .toast.success {
+      background: linear-gradient(135deg, #10b981, #059669);
+      box-shadow: 0 15px 40px rgba(16, 185, 129, 0.4);
+    }
+
+    .toast.error {
+      background: linear-gradient(135deg, #ef4444, #dc2626);
+      box-shadow: 0 15px 40px rgba(239, 68, 68, 0.4);
+    }
+
+    /* Loading Spinner */
+    .loading-spinner {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      border-top-color: white;
+      animation: spin 1s linear infinite;
+      margin-right: 8px;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Success Checkmark Animation */
+    .success-checkmark {
+      display: inline-block;
+      animation: checkPop 0.5s ease;
+    }
+
+    @keyframes checkPop {
+      0% {
+        transform: scale(0);
+      }
+
+      50% {
+        transform: scale(1.3);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    /* Product card loading skeleton */
+    .skeleton {
+      background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+      background-size: 200% 100%;
+      animation: skeletonShimmer 1.5s infinite;
+      border-radius: 8px;
+    }
+
+    @keyframes skeletonShimmer {
+      0% {
+        background-position: 200% 0;
+      }
+
+      100% {
+        background-position: -200% 0;
+      }
+    }
+
+    /* ==================== OFFERS SECTION ==================== */
+    .offers-banner {
+      background: linear-gradient(135deg, #1e1b4b, #312e81, #4c1d95);
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .offers-banner::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+      animation: shimmerBg 10s linear infinite;
+    }
+
+    @keyframes shimmerBg {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    .offers-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .offers-title {
+      color: white;
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .offers-title span {
+      animation: bounce 1s ease infinite;
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-5px);
+      }
+    }
+
+    .offers-scroll-hint {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 12px;
+    }
+
+    .offers-carousel {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding-bottom: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .offers-carousel::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .offers-carousel::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+    }
+
+    .offers-carousel::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 10px;
+    }
+
+    .offer-card {
+      flex: 0 0 280px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.05));
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .offer-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+      transition: left 0.5s ease;
+    }
+
+    .offer-card:hover::before {
+      left: 100%;
+    }
+
+    .offer-card:hover {
+      transform: translateY(-5px) scale(1.02);
+      border-color: rgba(255, 255, 255, 0.4);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .offer-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+
+    .offer-badge.brand {
+      background: linear-gradient(135deg, #f472b6, #ec4899);
+      color: white;
+    }
+
+    .offer-badge.price {
+      background: linear-gradient(135deg, #34d399, #10b981);
+      color: white;
+    }
+
+    .offer-badge.combo {
+      background: linear-gradient(135deg, #fbbf24, #f59e0b);
+      color: #1e1b4b;
+    }
+
+    .offer-badge.flash {
+      background: linear-gradient(135deg, #ef4444, #dc2626);
+      color: white;
+      animation: pulse 1.5s infinite;
+    }
+
+    .offer-badge.new {
+      background: linear-gradient(135deg, #818cf8, #6366f1);
+      color: white;
+    }
+
+    .offer-discount {
+      font-size: 32px;
+      font-weight: 800;
+      color: white;
+      line-height: 1;
+      margin-bottom: 8px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .offer-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.95);
+      margin-bottom: 5px;
+    }
+
+    .offer-desc {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.4;
+    }
+
+    .offer-code {
+      margin-top: 12px;
+      padding: 8px 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .offer-code-text {
+      font-family: monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fbbf24;
+      letter-spacing: 1px;
+    }
+
+    .offer-copy-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      padding: 4px 10px;
+      border-radius: 6px;
+      color: white;
+      font-size: 11px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .offer-copy-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    /* Running text banner */
+    .promo-ticker {
+      background: linear-gradient(90deg, #fbbf24, #f59e0b, #fbbf24);
+      padding: 8px 0;
+      overflow: hidden;
+      margin-bottom: 16px;
+      border-radius: 10px;
+    }
+
+    .promo-ticker-content {
+      display: flex;
+      animation: ticker 30s linear infinite;
+      white-space: nowrap;
+    }
+
+    @keyframes ticker {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .promo-ticker-item {
+      padding: 0 40px;
+      font-weight: 700;
+      color: #1e1b4b;
+      font-size: 13px;
+    }
+
+    .promo-ticker-item::before {
+      content: '🎁';
+      margin-right: 8px;
+    }
+  </style>
+
+</head>
+
+<body>
+  <div class="app">
+    <header>
+      <div class="header-left">
+        <div class="logo" onclick="location.href='index.html'">myBeauty</div>
+        <div class="header-subtitle">Shop all products</div>
+      </div>
+      <div style="display: flex; gap: 8px; align-items: center;">
+        <a href="profile.html" class="btn-header-cart" style="text-decoration: none;">👤 Profile</a>
+        <button id="cartButton" class="btn-header-cart" type="button">
+          <span>🛒</span> Cart
+          <span id="cart-badge" class="cart-badge">0</span>
+        </button>
+        <button onclick="logout()" class="btn-header-cart"
+          style="background: #ef4444; border-color: #ef4444; color: white;">Logout</button>
+      </div>
+    </header>
+
+    <!-- Scrolling Promo Ticker -->
+    <div class="promo-ticker">
+      <div class="promo-ticker-content">
+        <span class="promo-ticker-item">FREE Delivery on orders above ₹499</span>
+        <span class="promo-ticker-item">Use code BEAUTY15 for 15% off on ₹1500+</span>
+        <span class="promo-ticker-item">L'Oreal Products: Flat 20% OFF today!</span>
+        <span class="promo-ticker-item">Premium Brands at Unbeatable Prices</span>
+        <span class="promo-ticker-item">New User? Get ₹100 OFF on first order</span>
+        <span class="promo-ticker-item">FREE Delivery on orders above ₹499</span>
+        <span class="promo-ticker-item">Use code BEAUTY15 for 15% off on ₹1500+</span>
+        <span class="promo-ticker-item">L'Oreal Products: Flat 20% OFF today!</span>
+        <span class="promo-ticker-item">Premium Brands at Unbeatable Prices</span>
+        <span class="promo-ticker-item">New User? Get ₹100 OFF on first order</span>
+      </div>
+    </div>
+
+    <!-- Offers Carousel Banner -->
+    <div class="offers-banner">
+      <div class="offers-header">
+        <div class="offers-title">
+          <span>🔥</span> Today's Best Offers <span>🔥</span>
+        </div>
+        <div class="offers-scroll-hint">← Scroll for more →</div>
+      </div>
+      <div class="offers-carousel">
+        <!-- Offer: NEW USER -->
+        <div class="offer-card" onclick="copyCode('NEW100')">
+          <span class="offer-badge new">🆕 New User</span>
+          <div class="offer-discount">₹100 OFF</div>
+          <div class="offer-title">First Order Special</div>
+          <div class="offer-desc">Flat ₹100 off on your first order! Welcome to myBeauty family.</div>
+          <div class="offer-code">
+            <span class="offer-code-text">NEW100</span>
+            <button class="offer-copy-btn">Copy</button>
+          </div>
+        </div>
+
+        <!-- Offer: SAVE10 for ₹1000+ -->
+        <div class="offer-card" onclick="copyCode('SAVE10')">
+          <span class="offer-badge price">Easy Savings</span>
+          <div class="offer-discount">10% OFF</div>
+          <div class="offer-title">On Orders Above ₹1000</div>
+          <div class="offer-desc">Get 10% discount on any order above ₹1000. Max discount ₹200. Easy to use!</div>
+          <div class="offer-code">
+            <span class="offer-code-text">SAVE10</span>
+            <button class="offer-copy-btn">Copy</button>
+          </div>
+        </div>
+
+        <!-- Offer: Price Based BEAUTY15 -->
+        <div class="offer-card" onclick="copyCode('BEAUTY15')">
+          <span class="offer-badge price">Price Based</span>
+          <div class="offer-discount">15% OFF</div>
+          <div class="offer-title">On Orders Above ₹1500</div>
+          <div class="offer-desc">Get additional 15% discount on cart value above ₹1500. Max discount ₹300.</div>
+          <div class="offer-code">
+            <span class="offer-code-text">BEAUTY15</span>
+            <button class="offer-copy-btn">Copy</button>
+          </div>
+        </div>
+
+        <!-- Offer 2: Brand - L'Oreal -->
+        <div class="offer-card" onclick="copyCode('LOREAL20')">
+          <span class="offer-badge brand">Brand Special</span>
+          <div class="offer-discount">20% OFF</div>
+          <div class="offer-title">All L'Oreal Products</div>
+          <div class="offer-desc">Exclusive discount on entire L'Oreal range. Limited time offer!</div>
+          <div class="offer-code">
+            <span class="offer-code-text">LOREAL20</span>
+            <button class="offer-copy-btn">Copy</button>
+          </div>
+        </div>
+
+        <!-- Offer 3: Price Based Premium -->
+        <div class="offer-card" onclick="copyCode('LUXE25')">
+          <span class="offer-badge price">Premium</span>
+          <div class="offer-discount">25% OFF</div>
+          <div class="offer-title">On Orders Above ₹2500</div>
+          <div class="offer-desc">Extra 25% off on premium orders. Max discount ₹500. No brand restrictions!</div>
+          <div class="offer-code">
+            <span class="offer-code-text">LUXE25</span>
+            <button class="offer-copy-btn">Copy</button>
+          </div>
+        </div>
+
+        <!-- Offer 4: Brand - MAC -->
+        <div class="offer-card" onclick="copyCode('MAC18')">
+          <span class="offer-badge brand">MAC Cosmetics</span>
+          <div class="offer-discount">18% OFF</div>
+          <div class="offer-title">MAC Lipsticks & Foundations</div>
+          <div class="offer-desc">Flat 18% off on MAC lipsticks, foundations, and powders. Be bold!</div>
+          <div class="offer-code">
+            <span class="offer-code-text">MAC18</span>
+            <button class="offer-copy-btn">Copy</button>
+          </div>
+        </div>
+
+        <!-- Offer 5: Flash Sale -->
+        <div class="offer-card" onclick="copyCode('FLASH30')">
+          <span class="offer-badge flash">⚡ Flash Sale</span>
+          <div class="offer-discount">30% OFF</div>
+          <div class="offer-title">Next 2 Hours Only!</div>
+          <div class="offer-desc">Hurry! Massive 30% discount on selected skincare products. Ends soon!</div>
+          <div class="offer-code">
+            <span class="offer-code-text">FLASH30</span>
+            <button class="offer-copy-btn">Copy</button>
+          </div>
+        </div>
+
+        <!-- Offer 6: Brand - Maybelline -->
+        <div class="offer-card" onclick="copyCode('MAYB22')">
+          <span class="offer-badge brand">Maybelline</span>
+          <div class="offer-discount">22% OFF</div>
+          <div class="offer-title">Maybelline New York Range</div>
+          <div class="offer-desc">Get 22% off on all Maybelline products. Eye makeup, lips & more!</div>
+          <div class="offer-code">
+            <span class="offer-code-text">MAYB22</span>
+            <button class="offer-copy-btn">Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BIG SEARCH SECTION -->
+  <style>
+    .big-search-section {
+      max-width: 800px;
+      margin: 0 auto 30px;
+      padding: 0 20px;
+      position: relative;
+      z-index: 50;
+    }
+
+    .big-search-box {
+      position: relative;
+      width: 100%;
+    }
+
+    .big-search-input {
+      width: 100%;
+      padding: 18px 25px 18px 55px;
+      border: 2px solid rgba(236, 72, 153, 0.2);
+      border-radius: 50px;
+      font-size: 16px;
+      font-family: 'Outfit', sans-serif;
+      outline: none;
+      transition: all 0.3s ease;
+      background: white;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+
+    .big-search-input:focus {
+      border-color: #ec4899;
+      box-shadow: 0 15px 30px -5px rgba(236, 72, 153, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .big-search-icon {
+      position: absolute;
+      left: 22px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 20px;
+      color: #9ca3af;
+    }
+
+    /* Reuse existing searchSuggestions style logic but position it specifically */
+    #searchSuggestions {
+      position: absolute;
+      top: 100%;
+      left: 20px;
+      right: 20px;
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-top: none;
+      border-radius: 0 0 20px 20px;
+      max-height: 300px;
+      overflow-y: auto;
+      z-index: 1000;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+  <div class="big-search-section">
+    <div class="big-search-box">
+      <span class="big-search-icon">🔍</span>
+      <input id="searchInput" class="big-search-input" type="text"
+        placeholder="Search for products, brands (e.g. Lakme, Maybelline)..." autocomplete="off" />
+      <div id="searchSuggestions" style="display:none;"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- FILTERS -->
+    <aside class="sidebar">
+      <h2>Filters</h2>
+      <p>Refine products by category, brand, and price.</p>
+
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Category</div>
+        <div class="chip-row" id="categoryChips"></div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Brand</div>
+        <select id="brandSelect">
+          <option value="">All brands</option>
+        </select>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Price range</div>
+        <div class="price-row">
+          <input id="minPrice" type="number" placeholder="Min" />
+          <span style="font-size: 11px; color:#9ca3af;">–</span>
+          <input id="maxPrice" type="number" placeholder="Max" />
+        </div>
+      </div>
+
+      <button id="resetFilters" class="reset-btn">Reset filters</button>
+    </aside>
+
+    <!-- CONTENT -->
+    <section class="content">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          Showing <span id="visibleCount">0</span> of
+          <span id="totalCount">0</span> products
+        </div>
+        <div class="toolbar-right">
+
+          <span>Sort:</span>
+          <select id="sortSelect">
+            <option value="recommended">Recommended</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating-desc">Rating: high to low</option>
+            <option value="reviews-desc">Most reviewed</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="productGrid" class="product-grid"></div>
+      <div id="emptyState" class="empty-state" style="display:none;">
+        No products match your filters. Try changing filters or search term.
+      </div>
+    </section>
+  </main>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div id="cartDrawerBackdrop" class="cart-drawer-backdrop">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <div class="cart-title">
+          Your cart <span id="cartItemCountLabel" style="font-size: 12px; color: #6b7280;"></span>
+        </div>
+        <button id="cartCloseButton" class="cart-close-btn" type="button">&times;</button>
+      </div>
+      <div class="cart-body">
+        <div id="cartItems"></div>
+        <div id="cartEmptyState" class="cart-empty">
+          Your cart is empty. Add something beautiful ✨
+        </div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-summary-row">
+          <div class="cart-summary-label">Subtotal</div>
+          <div id="cartSubtotal" class="cart-summary-value">₹0.00</div>
+        </div>
+        <div class="cart-summary-row">
+          <div class="cart-summary-label">Delivery</div>
+          <div id="cartDelivery" class="cart-summary-value">FREE</div>
+        </div>
+
+        <!-- Coupon Code Input -->
+        <div class="cart-coupon"
+          style="margin: 12px 0; padding: 10px; background: linear-gradient(135deg, #fef3c7, #fde68a); border-radius: 10px;">
+          <label style="display: block; font-size: 11px; font-weight: 600; color: #92400e; margin-bottom: 6px;">🎁 Have
+            a coupon code?</label>
+          <div style="display: flex; gap: 8px;">
+            <input type="text" id="couponInput" placeholder="Enter code (e.g. BEAUTY15)"
+              style="flex: 1; padding: 8px 12px; border: 2px solid #fbbf24; border-radius: 8px; font-size: 12px; text-transform: uppercase;">
+            <button onclick="applyCoupon()" id="applyCouponBtn"
+              style="padding: 8px 16px; background: linear-gradient(135deg, #f59e0b, #d97706); color: white; border: none; border-radius: 8px; font-weight: 700; font-size: 12px; cursor: pointer;">Apply</button>
+          </div>
+          <div id="couponStatus" style="font-size: 11px; margin-top: 5px; color: #92400e;"></div>
+        </div>
+
+        <!-- Discount Row (hidden initially) -->
+        <div class="cart-summary-row" id="discountRow" style="display: none; color: #10b981;">
+          <div class="cart-summary-label">🎉 Discount (<span id="appliedCouponCode">-</span>)</div>
+          <div id="cartDiscount" class="cart-summary-value" style="font-weight: 700;">-₹0.00</div>
+        </div>
+
+        <div class="cart-summary-row" style="border-top: 2px solid #e5e7eb; padding-top: 10px; margin-top: 8px;">
+          <div class="cart-summary-label"><strong>Total</strong></div>
+          <div id="cartTotal" class="cart-summary-value"><strong>₹0.00</strong></div>
+        </div>
+
+        <!-- NEW: payment + delivery options -->
+        <div class="cart-options">
+          <div class="cart-option">
+            <label for="paymentMethod">💳 Mode of payment</label>
+            <select id="paymentMethod">
+              <option value="cod">Cash on Delivery</option>
+              <option value="card">Card (Credit/Debit)</option>
+              <option value="upi">UPI</option>
+              <option value="wallet">Wallet</option>
+            </select>
+          </div>
+          <div class="cart-option">
+            <label for="deliverySpeed">🚚 Delivery speed</label>
+            <select id="deliverySpeed">
+              <option value="standard">Standard (2-3 hours) - FREE</option>
+              <option value="instant">Instant (15 mins) - +₹49</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="checkout-btn" id="checkoutBtn" type="button">
+          Place order
+        </button>
+        <div class="checkout-note">
+          Order will be stored in MySQL database with order ID, items, payment method, and delivery preference.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer"></div>
+
+  <script>
+    // Toast notification function
+    function showToast(message, type = 'info') {
+      const toast = document.createElement('div');
+      toast.className = `toast ${type}`;
+      toast.innerHTML = type === 'success' ? `<span class="success-checkmark">✓</span> ${message}` : message;
+      document.body.appendChild(toast);
+
+      setTimeout(() => toast.classList.add('show'), 10);
+      setTimeout(() => {
+        toast.classList.remove('show');
+        setTimeout(() => toast.remove(), 400);
+      }, 3000);
+    }
+
+    // Copy coupon code to clipboard
+    function copyCode(code) {
+      navigator.clipboard.writeText(code).then(() => {
+        showToast(`Code "${code}" copied! Apply at checkout.`, 'success');
+        // Store the applied coupon
+        localStorage.setItem('myBeautyAppliedCoupon', code);
+      }).catch(() => {
+        showToast(`Code: ${code}`, 'info');
+      });
+    }
+
+    // Coupon discount calculator
+    const COUPONS = {
+      'NEW100': { type: 'flat', discount: 100, maxDiscount: 100, description: '₹100 off for new users' },
+      'SAVE10': { type: 'price', minOrder: 1000, discount: 10, maxDiscount: 200, description: '10% off on ₹1000+' },
+      'BEAUTY15': { type: 'price', minOrder: 1500, discount: 15, maxDiscount: 300, description: '15% off on ₹1500+' },
+      'LOREAL20': { type: 'brand', brand: 'loreal', discount: 20, maxDiscount: 500, description: '20% off L\'Oreal' },
+      'LUXE25': { type: 'price', minOrder: 2500, discount: 25, maxDiscount: 500, description: '25% off on ₹2500+' },
+      'MAC18': { type: 'brand', brand: 'mac', discount: 18, maxDiscount: 400, description: '18% off MAC' },
+      'FLASH30': { type: 'flash', discount: 30, maxDiscount: 600, description: '30% off Flash Sale' },
+      'MAYB22': { type: 'brand', brand: 'maybelline', discount: 22, maxDiscount: 450, description: '22% off Maybelline' }
+    };
+
+    let appliedCoupon = localStorage.getItem('myBeautyAppliedCoupon') || '';
+
+    let products = [];
+    let filteredProducts = [];
+    const cart = {};
+
+
+    // DOM elements
+    const categoryChipsContainer = document.getElementById('categoryChips');
+    const brandSelect = document.getElementById('brandSelect');
+    const minPriceInput = document.getElementById('minPrice');
+    const maxPriceInput = document.getElementById('maxPrice');
+    const resetFiltersBtn = document.getElementById('resetFilters');
+
+    const searchInput = document.getElementById('searchInput');
+    const sortSelect = document.getElementById('sortSelect');
+
+    const productGrid = document.getElementById('productGrid');
+    const emptyState = document.getElementById('emptyState');
+    const visibleCountEl = document.getElementById('visibleCount');
+    const totalCountEl = document.getElementById('totalCount');
+    const cartBadge = document.getElementById('cart-badge');
+
+    // Cart drawer elements
+    const cartButton = document.getElementById('cartButton');
+    const cartDrawerBackdrop = document.getElementById('cartDrawerBackdrop');
+    const cartCloseButton = document.getElementById('cartCloseButton');
+    const cartItemsContainer = document.getElementById('cartItems');
+    const cartEmptyState = document.getElementById('cartEmptyState');
+    const cartItemCountLabel = document.getElementById('cartItemCountLabel');
+    const cartSubtotalEl = document.getElementById('cartSubtotal');
+    const cartTotalEl = document.getElementById('cartTotal');
+
+    const paymentMethodSelect = document.getElementById('paymentMethod');
+    const deliverySpeedSelect = document.getElementById('deliverySpeed');
+    const checkoutBtn = document.getElementById('checkoutBtn');
+
+    // Helpers
+    // Currency in Rupees
+    function formatPrice(value) {
+      return '₹' + Number(value || 0).toFixed(2);
+    }
+
+    // Delivery charges
+    const DELIVERY_CHARGES = {
+      instant: 49, // ₹49 for instant
+      standard: 0 // Free standard
+    };
+
+    function createStars(rating) {
+      const r = Math.round(Number(rating) || 0);
+      return '★'.repeat(r) + '☆'.repeat(5 - r);
+    }
+
+    function getActiveCategory() {
+      const active = categoryChipsContainer.querySelector('.chip.active');
+      return active ? active.dataset.value : '';
+    }
+
+    // Load products from MySQL API
+    function loadProducts() {
+      console.log('🔄 Loading products from MySQL database...');
+      fetch('/api/products')
+        .then(res => {
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status}: ${res.statusText}`);
+          }
+          return res.json();
+        })
+        .then(data => {
+          console.log(`✅ Loaded ${data.length} products from MySQL`);
+          products = data.map(p => ({
+            id: p.product_id,
+            brand: p.brand || '',
+            category: p.category || '',
+            name: p.product_name || '',
+            price: Number(p.price) || 0,
+            rating: Number(p.rating) || 0,
+            number_of_reviews: Number(p.number_of_reviews) || 0
+          }));
+
+          filteredProducts = [...products];
+          totalCountEl.textContent = products.length.toString();
+
+          initFiltersFromData();
+          initFromUrlParams();
+          applyFilters();
+        })
+        .catch(err => {
+          console.error('❌ Failed to load products from MySQL:', err);
+          // Show error message to user
+          productGrid.innerHTML = `
+  <div
+    style="grid-column: 1/-1; padding: 40px; text-align: center; background: #fee2e2; border-radius: 12px; color: #991b1b;">
+    <h3 style="margin-bottom: 10px;">⚠️ Could not connect to database</h3>
+    <p style="font-size: 14px; margin-bottom: 15px;">Make sure the server is running on port 3000</p>
+    <p style="font-size: 13px; color: #7f1d1d;">Run: <code
+        style="background: #fff; padding: 2px 6px; border-radius: 4px;">npm start</code></p>
+  </div>
+  `;
+        });
+    }
+
+    function initFiltersFromData() {
+      // categories
+      const categories = [...new Set(products.map(p => p.category).filter(Boolean))].sort();
+      categoryChipsContainer.innerHTML = '';
+
+      const allChip = document.createElement('button');
+      allChip.className = 'chip active';
+      allChip.textContent = 'All';
+      allChip.dataset.value = '';
+      categoryChipsContainer.appendChild(allChip);
+
+      categories.forEach(cat => {
+        const chip = document.createElement('button');
+        chip.className = 'chip';
+        chip.textContent = cat;
+        chip.dataset.value = cat;
+        categoryChipsContainer.appendChild(chip);
+      });
+
+      categoryChipsContainer.addEventListener('click', (e) => {
+        if (!e.target.classList.contains('chip')) return;
+        categoryChipsContainer.querySelectorAll('.chip').forEach(chip => chip.classList.remove('active'));
+        e.target.classList.add('active');
+        applyFilters();
+      });
+
+      // brands
+      const brands = [...new Set(products.map(p => p.brand).filter(Boolean))].sort();
+      brands.forEach(brand => {
+        const opt = document.createElement('option');
+        opt.value = brand;
+        opt.textContent = brand;
+        brandSelect.appendChild(opt);
+      });
+
+      // price placeholders
+      if (products.length) {
+        const prices = products.map(p => p.price);
+        const min = Math.min(...prices);
+        const max = Math.max(...prices);
+        minPriceInput.placeholder = min.toFixed(0);
+        maxPriceInput.placeholder = max.toFixed(0);
+      }
+    }
+
+    // Read category/search from URL
+    function initFromUrlParams() {
+      const params = new URLSearchParams(window.location.search);
+      const categoryParam = params.get('category');
+      const qParam = params.get('q');
+
+      if (qParam) {
+        searchInput.value = qParam;
+      }
+
+      if (categoryParam) {
+        const chip = Array.from(categoryChipsContainer.querySelectorAll('.chip'))
+          .find(c => c.dataset.value.toLowerCase().includes(categoryParam.toLowerCase()));
+        if (chip) {
+          categoryChipsContainer.querySelectorAll('.chip').forEach(ch => ch.classList.remove('active'));
+          chip.classList.add('active');
+        }
+      }
+    }
+
+    // Filters + sort
+    function applyFilters() {
+      const query = searchInput.value.trim().toLowerCase();
+      const brand = brandSelect.value;
+      const category = getActiveCategory();
+
+      const minPrice = parseFloat(minPriceInput.value) || 0;
+      const maxPrice = parseFloat(maxPriceInput.value) || 0;
+
+      filteredProducts = products.filter(p => {
+        if (query) {
+          const text = (p.name + ' ' + p.brand + ' ' + p.category).toLowerCase();
+          if (!text.includes(query)) return false;
+        }
+        if (brand && p.brand !== brand) return false;
+        if (category && p.category !== category) return false;
+        if (minPrice && p.price < minPrice) return false; if (maxPrice && p.price > maxPrice) return false;
+        return true;
+      });
+
+      applySort();
+      renderProducts();
+    }
+
+    function applySort() {
+      const val = sortSelect.value;
+      filteredProducts.sort((a, b) => {
+        switch (val) {
+          case 'price-asc': return a.price - b.price;
+          case 'price-desc': return b.price - a.price;
+          case 'rating-desc': return b.rating - a.rating;
+          case 'reviews-desc': return b.number_of_reviews - a.number_of_reviews;
+          case 'recommended':
+          default: {
+            const scoreA = a.rating * Math.log(a.number_of_reviews + 1) - a.price / 80;
+            const scoreB = b.rating * Math.log(b.number_of_reviews + 1) - b.price / 80;
+            return scoreB - scoreA;
+          }
+        }
+      });
+    }
+
+    function renderProducts() {
+      productGrid.innerHTML = '';
+
+      if (!filteredProducts.length) {
+        emptyState.style.display = 'block';
+      } else {
+        emptyState.style.display = 'none';
+      }
+
+      visibleCountEl.textContent = filteredProducts.length.toString();
+
+      filteredProducts.forEach(p => {
+        const card = document.createElement('article');
+        card.className = 'product-card';
+
+        const ratingText = `${p.rating.toFixed(1)} • ${p.number_of_reviews} reviews`;
+
+        card.innerHTML = `
+    <div class="product-brand">${p.brand}</div>
+    <div class="product-name">${p.name}</div>
+    <div class="product-category">${p.category}</div>
+    <div class="meta-row">
+      <div>
+        <span class="stars">${createStars(p.rating)}</span>
+        <span>${p.rating.toFixed(1)}</span>
+      </div>
+      <div>${ratingText}</div>
+    </div>
+    <div class="price-row">
+      <div class="price-main">${formatPrice(p.price)}</div>
+      <button class="btn-add" data-id="${p.id}">+ Add</button>
+    </div>
+    `;
+
+        productGrid.appendChild(card);
+      });
+
+      productGrid.querySelectorAll('.btn-add').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id;
+          const item = products.find(p => String(p.id) === String(id));
+          if (item) addToCart(item);
+        });
+      });
+    }
+
+    // Cart logic
+    function addToCart(product) {
+      if (!cart[product.id]) {
+        cart[product.id] = { item: product, qty: 0 };
+      }
+      cart[product.id].qty += 1;
+      updateCartUI();
+
+      // Show "Added to cart" popup - CENTERED
+      const popup = document.createElement('div');
+      popup.style.cssText = 'position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:linear-gradient(135deg,#10b981,#059669);color:white;padding:25px 40px;border-radius:16px;font-weight:700;font-size:18px;z-index:9999;box-shadow:0 20px 50px rgba(0,0,0,0.3);text-align:center;';
+      popup.innerHTML = '✅ Added to cart!<br><span style="font-size:14px;font-weight:400;opacity:0.9;">' + product.name + '</span>';
+      document.body.appendChild(popup);
+      setTimeout(() => popup.remove(), 1500);
+    }
+
+    function updateCartUI() {
+      const entries = Object.values(cart);
+      const totalItems = entries.reduce((sum, e) => sum + e.qty, 0);
+
+      // Badge
+      cartBadge.textContent = totalItems.toString();
+
+      // Item count label
+      cartItemCountLabel.textContent = totalItems > 0 ? `(${totalItems} items)` : '(empty)';
+
+      // Empty state or list
+      if (!entries.length) {
+        cartItemsContainer.innerHTML = '';
+        cartEmptyState.style.display = 'block';
+      } else {
+        cartEmptyState.style.display = 'none';
+        cartItemsContainer.innerHTML = '';
+
+        entries.forEach(({ item, qty }) => {
+          const row = document.createElement('div');
+          row.className = 'cart-item';
+          const linePrice = item.price * qty;
+
+          row.innerHTML = `
+    <div>
+      <div class="cart-item-name">${item.name}</div>
+      <div class="cart-item-brand">${item.brand}</div>
+      <div class="cart-item-qty">Qty: ${qty}</div>
+    </div>
+    <div class="cart-item-controls">
+      <div>${formatPrice(linePrice)}</div>
+      <div class="cart-qty-buttons">
+        <button type="button" data-action="decrease">-</button>
+        <span>${qty}</span>
+        <button type="button" data-action="increase">+</button>
+      </div>
+      <button class="cart-remove-btn" type="button">Remove</button>
+    </div>
+    `;
+
+          const [minusBtn, plusBtn] = row.querySelectorAll('.cart-qty-buttons button');
+          const removeBtn = row.querySelector('.cart-remove-btn');
+
+          minusBtn.addEventListener('click', () => {
+            if (cart[item.id].qty > 1) {
+              cart[item.id].qty -= 1;
+            } else {
+              delete cart[item.id];
+            }
+            updateCartUI();
+          });
+
+          plusBtn.addEventListener('click', () => {
+            cart[item.id].qty += 1;
+            updateCartUI();
+          });
+
+          removeBtn.addEventListener('click', () => {
+            delete cart[item.id];
+            updateCartUI();
+          });
+
+          cartItemsContainer.appendChild(row);
+        });
+      }
+
+      const subtotal = entries.reduce((sum, e) => sum + e.item.price * e.qty, 0);
+      const deliveryType = deliverySpeedSelect ? deliverySpeedSelect.value : 'standard';
+      const delivery = entries.length > 0 ? (DELIVERY_CHARGES[deliveryType] || 0) : 0;
+      cartSubtotalEl.textContent = formatPrice(subtotal);
+      const deliveryEl = document.getElementById('cartDelivery');
+      if (deliveryEl) {
+        deliveryEl.textContent = deliveryType === 'instant' ? '₹49.00' : 'FREE';
+      }
+
+      // Calculate coupon discount
+      let discount = 0;
+      const discountRow = document.getElementById('discountRow');
+      const cartDiscountEl = document.getElementById('cartDiscount');
+      const appliedCouponCodeEl = document.getElementById('appliedCouponCode');
+      const couponInput = document.getElementById('couponInput');
+
+      if (appliedCoupon && COUPONS[appliedCoupon] && subtotal > 0) {
+        const couponData = COUPONS[appliedCoupon];
+
+        // Check if coupon is valid for this order
+        let isValid = false;
+
+        if (couponData.type === 'flat') {
+          // Flat discount - just subtract the fixed amount
+          discount = Math.min(couponData.discount, subtotal, couponData.maxDiscount);
+          isValid = true;
+        } else if (couponData.type === 'price' && subtotal >= couponData.minOrder) {
+          discount = Math.min(subtotal * couponData.discount / 100, couponData.maxDiscount);
+          isValid = true;
+        } else if (couponData.type === 'brand') {
+          // Calculate discount only on matching brand products
+          const brandDiscount = entries
+            .filter(e => e.item.brand.toLowerCase().includes(couponData.brand))
+            .reduce((sum, e) => sum + e.item.price * e.qty, 0);
+          discount = Math.min(brandDiscount * couponData.discount / 100, couponData.maxDiscount);
+          isValid = brandDiscount > 0;
+        } else if (couponData.type === 'flash') {
+          discount = Math.min(subtotal * couponData.discount / 100, couponData.maxDiscount);
+          isValid = true;
+        }
+
+        if (isValid && discount > 0) {
+          discountRow.style.display = 'flex';
+          cartDiscountEl.textContent = '-₹' + discount.toFixed(2);
+          appliedCouponCodeEl.textContent = appliedCoupon;
+          if (couponInput) couponInput.value = appliedCoupon;
+        } else {
+          discountRow.style.display = 'none';
+          discount = 0;
+        }
+      } else {
+        if (discountRow) discountRow.style.display = 'none';
+      }
+
+      const finalTotal = subtotal + delivery - discount;
+      cartTotalEl.innerHTML = '<strong>' + formatPrice(finalTotal) + '</strong>';
+    }
+
+    // Apply coupon function
+    function applyCoupon() {
+      const couponInput = document.getElementById('couponInput');
+      const couponStatus = document.getElementById('couponStatus');
+      const code = couponInput.value.trim().toUpperCase();
+
+      if (!code) {
+        couponStatus.innerHTML = '❌ Please enter a coupon code';
+        couponStatus.style.color = '#dc2626';
+        return;
+      }
+
+      if (COUPONS[code]) {
+        const coupon = COUPONS[code];
+        const user = JSON.parse(localStorage.getItem('myBeautyUser') || 'null');
+
+        // Calculate subtotal for validation
+        const entries = Object.values(cart);
+        const subtotal = entries.reduce((sum, e) => sum + e.item.price * e.qty, 0);
+
+        // 1. Check Login for NEW100
+        if (code === 'NEW100') {
+          if (!user) {
+            couponStatus.innerHTML = '❌ Please login to use this coupon';
+            couponStatus.style.color = '#dc2626';
+            return;
+          }
+          if (user.order_count && user.order_count > 0) {
+            couponStatus.innerHTML = '❌ Code valid only for first order';
+            couponStatus.style.color = '#dc2626';
+            return;
+          }
+        }
+
+        // 2. Check Minimum Order Value
+        if (coupon.type === 'price' && subtotal < coupon.minOrder) {
+          couponStatus.innerHTML = `❌ Order must be above ₹${coupon.minOrder}`;
+          couponStatus.style.color = '#dc2626';
+          return;
+        }
+
+        appliedCoupon = code;
+        localStorage.setItem('myBeautyAppliedCoupon', code);
+        couponStatus.innerHTML = '✅ Coupon applied! Discount will show in total.';
+        couponStatus.style.color = '#059669';
+        showToast(`Coupon ${code} applied successfully!`, 'success');
+        updateCartUI();
+      } else {
+        couponStatus.innerHTML = '❌ Invalid coupon code';
+        couponStatus.style.color = '#dc2626';
+        showToast('Invalid coupon code', 'error');
+      }
+    }
+
+    // Remove applied coupon
+    function removeCoupon() {
+      appliedCoupon = '';
+      localStorage.removeItem('myBeautyAppliedCoupon');
+      const couponInput = document.getElementById('couponInput');
+      const couponStatus = document.getElementById('couponStatus');
+      if (couponInput) couponInput.value = '';
+      if (couponStatus) couponStatus.innerHTML = '';
+      updateCartUI();
+      showToast('Coupon removed', 'info');
+    }
+
+    // Cart drawer open/close
+    function openCartDrawer() {
+      cartDrawerBackdrop.classList.add('open');
+    }
+
+    function closeCartDrawer() {
+      cartDrawerBackdrop.classList.remove('open');
+    }
+
+    cartButton.addEventListener('click', openCartDrawer);
+    cartCloseButton.addEventListener('click', closeCartDrawer);
+    cartDrawerBackdrop.addEventListener('click', (e) => {
+      if (e.target === cartDrawerBackdrop) closeCartDrawer();
+    });
+
+    // Filters/search listeners with AUTOCOMPLETE
+    const searchSuggestions = document.getElementById('searchSuggestions');
+
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.toLowerCase().trim();
+      applyFilters();
+
+      // Show autocomplete suggestions
+      if (query.length < 2) { searchSuggestions.style.display = 'none'; return; } const matches = products.filter(p =>
+        p.name.toLowerCase().includes(query) ||
+        p.brand.toLowerCase().includes(query) ||
+        p.category.toLowerCase().includes(query)
+      ).slice(0, 8); // Max 8 suggestions
+
+      if (matches.length === 0) {
+        searchSuggestions.style.display = 'none';
+        return;
+      }
+
+      searchSuggestions.innerHTML = matches.map(p => `
+      <div class="suggestion-item" data-name="${p.name}"
+        style="padding:12px 15px;border-bottom:1px solid #f3f4f6;cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:background 0.2s;">
+        <div>
+          <div style="font-weight:600;color:#111827;">${highlightMatch(p.name, query)}</div>
+          <div style="font-size:12px;color:#6b7280;">${p.brand} • ${p.category}</div>
+        </div>
+        <div style="font-weight:700;color:#667eea;">₹${p.price.toFixed(2)}</div>
+      </div>
+      `).join('');
+
+      searchSuggestions.style.display = 'block';
+
+      // Add click handlers to suggestions
+      searchSuggestions.querySelectorAll('.suggestion-item').forEach(item => {
+        item.addEventListener('mouseenter', () => item.style.background = '#f3f4f6');
+        item.addEventListener('mouseleave', () => item.style.background = 'white');
+        item.addEventListener('click', () => {
+          searchInput.value = item.dataset.name;
+          searchSuggestions.style.display = 'none';
+          applyFilters();
+        });
+      });
+    });
+
+    // Helper to highlight matching text
+    function highlightMatch(text, query) {
+      const regex = new RegExp(`(${query})`, 'gi');
+      return text.replace(regex, '<mark style="background:#fef08a;padding:0 2px;border-radius:2px;">$1</mark>');
+    }
+
+    // Hide suggestions on click outside
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.toolbar-search')) {
+        searchSuggestions.style.display = 'none';
+      }
+    });
+    sortSelect.addEventListener('change', () => {
+      applySort();
+      renderProducts();
+    });
+    brandSelect.addEventListener('change', applyFilters);
+    minPriceInput.addEventListener('change', applyFilters);
+    maxPriceInput.addEventListener('change', applyFilters);
+
+    // Delivery speed change - update total
+    deliverySpeedSelect.addEventListener('change', updateCartUI);
+
+    resetFiltersBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      brandSelect.value = '';
+      minPriceInput.value = '';
+      maxPriceInput.value = '';
+      categoryChipsContainer.querySelectorAll('.chip').forEach(ch => ch.classList.remove('active'));
+      const allChip = categoryChipsContainer.querySelector('.chip[data-value=""]');
+      if (allChip) allChip.classList.add('active');
+      sortSelect.value = 'recommended';
+      applyFilters();
+    });
+
+    // Checkout - place order in MySQL database
+    checkoutBtn.addEventListener('click', async () => {
+      const entries = Object.entries(cart).map(([id, data]) => ({
+        id: Number(id),
+        ...data
+      }));
+
+      if (entries.length === 0) {
+        showToast('Your cart is empty!', 'error');
+        return;
+      }
+
+      // Get user from localStorage (simple auth for demo)
+      const user = JSON.parse(localStorage.getItem('myBeautyUser') || 'null');
+      if (!user || !user.customer_id) {
+        showToast('Please login or signup first to place an order!', 'error');
+        setTimeout(() => window.location.href = 'welcome.html', 1500);
+        return;
+      }
+
+      const payment = paymentMethodSelect.value;
+      const speed = deliverySpeedSelect.value;
+
+      console.log('📦 Preparing order...', { user, entries, payment, speed });
+
+      // Prepare order data with robust field handling
+      const orderData = {
+        customer_id: user.customer_id,
+        payment_method: payment,
+        delivery_speed: speed,
+        items: entries.map(e => ({
+          product_id: e.id,
+          product_name: e.item.name || e.item.product_name || 'Unknown Product',
+          quantity: e.qty,
+          unit_price: e.item.price || 0
+        }))
+      };
+
+      console.log('📦 Order data:', orderData);
+
+      // Disable button during request with loading spinner
+      checkoutBtn.disabled = true;
+      checkoutBtn.innerHTML = '<span class="loading-spinner"></span> Processing...';
+
+      try {
+        const response = await fetch('/api/orders', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(orderData)
+        });
+
+        const result = await response.json();
+
+        if (response.ok) {
+          // Calculate total with delivery
+          const deliveryCharge = speed === 'instant' ? 49 : 0;
+          const finalTotal = result.total_amount + deliveryCharge;
+          const deliveryTime = speed === 'instant' ? '15 minutes' : '2-3 hours';
+
+          // Show success toast
+          showToast(`Order #${result.order_id} placed successfully! 🎉`, 'success');
+
+          // Show beautiful order confirmation popup
+          const popup = document.createElement('div');
+          popup.style.cssText = 'position:fixed;inset:0;background:rgba(15,23,42,0.8);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;z-index:9999;animation:fadeIn 0.3s ease;';
+          popup.innerHTML = '<div style="background:white;border-radius:24px;padding:40px;text-align:center;max-width:400px;margin:20px;animation:slideUp 0.4s ease;box-shadow:0 25px 50px rgba(0,0,0,0.3);"><div style="font-size:64px;margin-bottom:20px;animation:checkPop 0.5s ease;">✅</div><h2 style="color:#111827;margin-bottom:10px;font-size:24px;">Order Confirmed!</h2><p style="color:#6b7280;margin-bottom:20px;">Thank you for shopping with myBeauty!</p><div style="background:linear-gradient(135deg,#667eea08,#764ba208);border-radius:12px;padding:15px;margin-bottom:20px;"><div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="color:#6b7280;">Order ID</span><span style="font-weight:700;color:#667eea;">#' + result.order_id + '</span></div><div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="color:#6b7280;">Total</span><span style="font-weight:700;">₹' + finalTotal.toFixed(2) + '</span></div><div style="display:flex;justify-content:space-between;"><span style="color:#6b7280;">Delivery</span><span style="font-weight:600;color:#10b981;">' + deliveryTime + '</span></div></div><button onclick="this.closest(\'div\').parentElement.remove()" style="background:linear-gradient(135deg,#667eea,#764ba2);color:white;border:none;padding:14px 40px;border-radius:50px;font-weight:700;cursor:pointer;font-size:16px;">Continue Shopping</button></div>';
+          document.body.appendChild(popup);
+
+          // Clear cart
+          Object.keys(cart).forEach(key => delete cart[key]);
+          updateCartUI();
+          closeCartDrawer();
+        } else {
+          // Error from server
+          showToast(`Failed to place order: ${result.error || 'Unknown error'}`, 'error');
+        }
+      } catch (err) {
+        console.error('Error placing order:', err);
+        showToast('Could not connect to server. Make sure backend is running!', 'error');
+      } finally {
+        checkoutBtn.disabled = false;
+        checkoutBtn.innerHTML = '🛒 Place Order';
+      }
+    });
+
+    // Init
+    loadProducts();
+    updateCartUI(); // start with empty cart UI
+
+    // Logout function
+    function logout() {
+      localStorage.removeItem('myBeautyUser');
+      showToast('Logged out successfully!', 'success');
+      setTimeout(() => window.location.href = 'welcome.html', 1000);
+    }
+  </script>
+</body>
+
+</html>

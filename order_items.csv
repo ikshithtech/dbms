@@ -1,0 +1,946 @@
+order_item_id,order_id,product_id,product_name,quantity,unit_price,total_line_price
+1,1001,2179869,Lock-It Powder Foundation,1,37.00,37.00
+2,1001,1520329,Smoky Extravagant Mascara,3,24.00,72.00
+3,1001,1684869,24K Gold Mask Pure Luxury Lift &  Firm Mask,2,85.00,170.00
+4,1001,2226280,Mini Eye Primer,2,13.00,26.00
+5,1001,2333037,Resistance Mask for Damaged Hair Mini,1,21.00,21.00
+6,1002,2191443,WASO: Hydrating Gel Beauty Sleeping Mask,2,38.00,76.00
+7,1002,2249407,Daisy Eau So Fresh Daze,1,100.00,100.00
+8,1002,2340230,Sake Toning Essence,2,52.00,104.00
+9,1002,1436666,Calèche Perfumed Body Lotion,3,85.00,255.00
+10,1002,2289072,Honey Body Butter Ultra-Hydrating Body Cream,3,35.00,105.00
+11,1003,2319184,GOOPGLOW 5% Glycolic Acid Overnight Glow Peel Light,2,125.00,250.00
+12,1003,2210466,Liquid Gold Mini,2,20.00,40.00
+13,1004,2254761,London Poppy Eau De Parfum Travel Spray,2,28.00,56.00
+14,1004,2202885,JV x NJ John Varvatos x Nick Jonas Red Edition Eau de Toilette Spray,1,74.00,74.00
+15,1004,2072270,Mixed Feelings Leave-In Blonde Drops,2,29.00,58.00
+16,1005,1636661,Classic - Cool Cotton Rollerball,2,24.00,48.00
+17,1006,2034999,Glass Action Universal Elixir,1,28.00,28.00
+18,1007,625178,CHANCE Eau de Toilette,1,85.00,85.00
+19,1007,2043362,Aqua Allegoria Mandarine Basilic Eau de Toilette,2,130.00,260.00
+20,1007,2152197,Lilly Lashes 3D Mink,2,30.00,60.00
+21,1008,2039188,Nectar Travel Spray,2,26.00,52.00
+22,1008,2057073,Snowflower Illuminating Face Oil,1,57.00,57.00
+23,1008,1808666,Self Tan Classic Bronzing Mist,1,35.00,35.00
+24,1008,2253763,Rose Milk Re-Hydrating Mist,3,29.00,87.00
+25,1008,2346682,Cocomino™ Glossing Shampoo,3,25.00,75.00
+26,1009,1737238,Milk Anti-Frizz Leave-In Nourishing Treatment,1,42.00,42.00
+27,1009,2329845,Anthurium Pink Candle,3,58.00,174.00
+28,1010,2231637,Color Touch-Up Spray,3,28.00,84.00
+29,1011,2330355,Night Serum,1,310.00,310.00
+30,1011,2088276,CC+ Cream Oil-Free Matte with SPF 40,1,39.50,39.50
+31,1011,1558055,Bamboo Reed Diffuser,2,48.00,96.00
+32,1011,1541622,Iconic Treatment-enriched Nail Polish,1,18.00,18.00
+33,1012,2301976,Vital-E™ Microbiome Age Defense Cream,3,75.00,225.00
+34,1012,1817378,Healthy Glow Bronzer,3,53.00,159.00
+35,1012,2266765,No. 7 Bonding Oil,3,28.00,84.00
+36,1012,2224053,Bye Bye Under Eye Full Coverage Anti-Aging Waterproof Concealer Mini,2,12.00,24.00
+37,1013,2324903,Evercalm™ Gentle Cleansing Gel,3,28.00,84.00
+38,1013,870964,Crème Cheek Colour Brush,1,36.00,36.00
+39,1013,2079945,N°5 L'EAU L'eau All-Over Spray,1,60.00,60.00
+40,1013,1977354,Lila Eyeshadow Palette,1,129.00,129.00
+41,1013,1158336,CHANCE EAU FRAÎCHE Moisturizing Body Cream,1,85.00,85.00
+42,1014,2290294,PRO Foundation Brush #47,3,30.00,90.00
+43,1014,2132348,Shade Variation Mask - Warm Chestnut Mini,1,18.00,18.00
+44,1014,2289072,Honey Body Butter Ultra-Hydrating Body Cream,1,35.00,35.00
+45,1015,2258804,Moisturizing Cream Cleanser,3,23.00,69.00
+46,1015,2320125,Vodka on the Rocks,1,240.00,240.00
+47,1016,1876994,Rapid Resurfacing Peel,1,46.00,46.00
+48,1016,973628,Pure Clean Daily Facial Cleanser,3,19.00,57.00
+49,1016,1461086,Amazonian Clay Waterproof Brow Mousse ,1,29.00,29.00
+50,1017,2155182,You Lucky Pucker Prep & Party Lip Gift Set,1,18.00,18.00
+51,1017,1215797,KenzoAmour,1,87.00,87.00
+52,1017,945956,Bienfait Multi-Vital SPF 30 Day Cream Moisturizer,2,50.00,100.00
+53,1017,2316834,Offline 3-Minute Hydration Hair Mask,1,38.00,38.00
+54,1017,1922277,Purifying Scalp Scrub with Sea Salt Mini,3,19.00,57.00
+55,1018,1456169,BLEU DE CHANEL Eau de Toilette Refillable Twist and Spray,2,82.00,164.00
+56,1019,2080323,Radiant Translucent Powder SPF 20,3,34.00,102.00
+57,1019,2111201,DÉFINICILS - High Definition Mascara Mini,1,13.00,13.00
+58,1019,1813757,Lip Color Sheer,2,55.00,110.00
+59,1020,2174977,Magnetic Nude Glimmer Highlighter,2,28.00,56.00
+60,1020,2350064,Mini Mediterranean Honeysuckle Eau de Parfum Travel Spray,3,30.00,90.00
+61,1021,1977115,Bb. While You Sleep Overnight Damage Repair Masque,2,49.00,98.00
+62,1021,2274322,Mothership VI Eyeshadow Palette - Midnight Sun,2,125.00,250.00
+63,1021,1807809,"Long Barrel Styler Pro Curling Iron 1""",1,140.00,140.00
+64,1021,2237063,Kombucha + 11% AHA Exfoliation Power Toner,3,38.00,114.00
+65,1022,50765,Exfoliating Tonic,3,16.00,48.00
+66,1022,2318723,Beau de Jour,2,128.00,256.00
+67,1022,2033215,Somei Yoshino Travel Spray,2,25.00,50.00
+68,1022,1985241,Truth Serum® Mini,3,24.00,72.00
+69,1022,2298685,Lilly Lashes Brush On Lash Adhesive: Black,3,13.00,39.00
+70,1023,1873405,Myth Eau de Parfum,1,100.00,100.00
+71,1023,1912765,Giulietta Hair Fragrance,3,34.00,102.00
+72,1024,2243053,Chroma Crystal Liquid Eyeshadow Mini Set,1,25.00,25.00
+73,1024,2084366,Cactus Water Moisturizer,1,38.00,38.00
+74,1024,1509512,Moisture Surge CC Cream Hydrating Colour Corrector Broad Spectrum SPF 30,2,39.50,79.00
+75,1025,2028371,The Essentials Anti-Aging Exfoliation Replenishment Kit,2,29.00,58.00
+76,1026,2191500,Magic Invisible Oud,3,145.00,435.00
+77,1027,1773159,Reserve - Velvet Flora,3,98.00,294.00
+78,1027,1932532,The Renewal Oil Mini,3,130.00,390.00
+79,1027,1897602,Wrinkle Release Facial Sheet Mask,1,12.00,12.00
+80,1027,2105856,Squalane + Omega Repair Cream,3,58.00,174.00
+81,1028,1863208,GenOptics Aura Essence Serum,2,245.00,490.00
+82,1028,2286714,Mokara Candle In Decorative Tin,3,22.00,66.00
+83,1028,2285856,Supersonic™ Hair Dryer Gift Edition with Red Case,2,399.00,798.00
+84,1028,1991231,Ultra Shine Lip Gloss,2,12.00,24.00
+85,1029,2242568,Clearing Skin Wash,2,39.00,78.00
+86,1029,1875467,Lip Magnet Liquid Lipstick,2,38.00,76.00
+87,1029,1840289,Problem Solution Toner,2,28.00,56.00
+88,1029,1923739,AQVA Pour Homme Atlantiqve,3,94.00,282.00
+89,1029,2254753,Wild Vanilla Orchid Eau De Parfum  Travel Spray,2,28.00,56.00
+90,1030,2030542,Luminous Hairspray Strong Finish,3,24.00,72.00
+91,1030,1787589,Matte Perfection Powder Foundation,1,20.00,20.00
+92,1030,2191039,Lightweight Conditioner,2,18.00,36.00
+93,1030,1954007,8% Glycolic Solutions Toner,3,40.00,120.00
+94,1030,1894468,Sweet Peach Papa Don’t Peach Blush,2,30.00,60.00
+95,1031,2067072,Mistress Hydrating Hair Balm Mini,2,15.00,30.00
+96,1032,1925940,Invisimatte Blotting Paper,3,16.00,48.00
+97,1033,905364,Tinted Moisturizer Broad Spectrum SPF 20 - Oil Free,3,46.00,138.00
+98,1033,2210623,Mandelic Acid 10% + HA,2,6.80,13.60
+99,1033,388512,ALLURE Eau de Parfum,1,105.00,105.00
+100,1034,2311272,Stay Naked Correcting Concealer Mini,2,14.00,28.00
+101,1034,2015493,Giulietta Candle,1,42.00,42.00
+102,1034,2126985,Elixir Ultime Oil Serum,3,50.00,150.00
+103,1034,1946987,English Pear & Freesia Hand Soap & Body Wash,2,42.00,84.00
+104,1034,2140226,CAVIAR Anti-Aging® Restructuring Bond Repair Leave-In Heat Protection Spray,1,32.00,32.00
+105,1035,2066009,Clarifying Blemish & Oil Control Cleanser,1,72.00,72.00
+106,1035,1770528,Memory Gel Sleeping Mask,2,108.00,216.00
+107,1035,2328615,Mini Perfume Wardrobe Set,3,55.00,165.00
+108,1035,2158715,Mood: Nude Color Collection Set,3,29.00,87.00
+109,1035,1829274,Beauty Amplifier Ultra Smoothing Primer,3,15.00,45.00
+110,1036,1118033,Retractable Waterproof Eyeliner,2,13.00,26.00
+111,1037,2274348,BRIGHTEYES™ Illuminating Anti-Fatigue Eye Cream,3,39.00,117.00
+112,1037,1743798,The Natural: Citrus Brush Cleaner,1,6.00,6.00
+113,1037,1689181,No Frizz Humidity Shield,1,24.00,24.00
+114,1038,1772821,POWER Advanced Wrinkle Fighter 360° Eye Serum,2,70.00,140.00
+115,1038,1425347,Color Minded Conditioner,3,34.00,102.00
+116,1038,2231447,Jade Massaging Comb,1,52.00,52.00
+117,1038,1910868,Eyebrow Shadow Mono,2,22.00,44.00
+118,1038,1890730,Strong Mint Mouthwash Concentrate,2,22.50,45.00
+119,1039,2052546,Dylan Blue Pour Femme,3,92.00,276.00
+120,1040,1864917,Gel Mask Hydrating & Quenching,2,20.00,40.00
+121,1040,2347219,Banana Bright™ Vitamin C Serum,1,65.00,65.00
+122,1040,2068922,Milk + Cake Duo,1,91.00,91.00
+123,1041,1599422,"Great Skin, Great Deal Set for Combination Oily Skin",2,28.00,56.00
+124,1041,1861996,Eyebrow Couture Definer,2,27.00,54.00
+125,1041,683862,Crème Ancienne®,2,296.00,592.00
+126,1041,1697010,Rose Anonyme Body And Hair Shower Gel,3,40.00,120.00
+127,1042,1792951,REVEAL Color Correcting Radiant Primer,2,36.00,72.00
+128,1042,2098861,Peony & Blush Suede Travel Candle,3,35.00,105.00
+129,1042,2309375,Maracuja Glossy Lip Oil,1,15.00,15.00
+130,1042,2311934,Sunkissed Hibiscus Travel Spray,3,27.00,81.00
+131,1043,2317691,Mini Keepsake Collection Set,1,48.00,48.00
+132,1043,2038958,Vanille Fatale,3,240.00,720.00
+133,1043,2238848,Super Curly Curls On The Go,2,30.00,60.00
+134,1043,2264653,Lovetint Lip & Cheek Stain,2,18.00,36.00
+135,1044,710970,N°5 Eau de Toilette,2,85.00,170.00
+136,1044,2115004,Dermask™ Hand Hydrating Mask,3,12.00,36.00
+137,1044,1988989,Hydro-Plumping Re-Texturizing Serum Concentrate,1,60.00,60.00
+138,1044,1891373,Glitter & Glow Liquid Eye Shadow,2,24.00,48.00
+139,1044,1768985,Hi-Fi,2,85.00,170.00
+140,1045,1734920,Noir Pour Femme,1,128.00,128.00
+141,1046,2250124,Intensive Moisture Cleanser,3,39.00,117.00
+142,1046,2066686,Aerosol Brush Cleansing Foam,3,25.00,75.00
+143,1046,1291988,Extra Eye Repair Cream,2,79.00,158.00
+144,1046,1734474,Jasmin Mint Toothpaste,2,10.50,21.00
+145,1046,1947977,Nectarine Blossom & Honey Body Crème,2,84.00,168.00
+146,1047,2208551,Lock-It Foundation Mini,3,18.00,54.00
+147,1047,2186427,MakeUp-BreakUp Cool Cleansing Oil,1,32.00,32.00
+148,1047,2313492,Hangover To Go Set,3,45.00,135.00
+149,1047,2064475,Natural Matte Eyeshadow Palette,3,38.00,114.00
+150,1047,640979,Hand Creams,1,12.00,12.00
+151,1048,2120780,"CHANCE EAU TENDRE
+Delicate Fragrance Touch-Up",3,70.00,210.00
+152,1048,1773159,Reserve - Velvet Flora,1,98.00,98.00
+153,1048,2297067,Tinted Glow Booster,3,39.00,117.00
+154,1049,1754639,Citrine Glowing Hydration Body Oil,3,44.00,132.00
+155,1049,2044725,Chinotto di Liguria,2,120.00,240.00
+156,1049,2327989,Daily Greens Oil-Free Gel Moisturizer with Moringa and Papaya,3,38.00,114.00
+157,1050,2236941,Haze Eyeshadow Palette Stack,1,48.00,48.00
+158,1050,1847706,Optical Blurring Brush,2,32.00,64.00
+159,1051,2316792,Haute Hydrators Kit,2,25.00,50.00
+160,1051,2081768,Know Knott™ Conditioning Detangler,3,30.00,90.00
+161,1051,2251635,Eyelash Curler,1,30.00,30.00
+162,1051,2316826,Lotus Youth Preserve Eye Cream,2,45.00,90.00
+163,1052,2001212,Rose Gold Elixir – 24k Gold Infused Beauty Oil Mini,3,22.00,66.00
+164,1052,2158491,Semi-Permanent Hair Color Fader,2,18.00,36.00
+165,1052,2290039,PRO Foundation Brush #70,3,30.00,90.00
+166,1052,77891,ETERNITY FOR MEN,2,83.00,166.00
+167,1053,2079945,N°5 L'EAU L'eau All-Over Spray,2,60.00,120.00
+168,1053,1737881,Ultimate Miracle Worker Eye Cream,3,70.00,210.00
+169,1053,2232239,Capture Youth Age-Delay Progressive Peeling Crème,2,95.00,190.00
+170,1054,1774819,Pep-Start Eye Cream,3,27.50,82.50
+171,1054,2001576,Liquid Matte Lipstick,3,20.00,60.00
+172,1055,1059500,Colonia Intensa,2,120.00,240.00
+173,1056,50997,Face Scrub,3,21.00,63.00
+174,1056,1868934,Heavenly Skin™ Bye Bye Pores™ Powder Brush #701,1,58.00,58.00
+175,1057,1839653,"30,000 Feet Volume Conditioner",1,25.00,25.00
+176,1057,1197458,HYPNÔSE DRAMA Instant Full Body Volume Mascara,2,27.50,55.00
+177,1058,2149482,Matte Perfection Tinted Moisturizer,2,18.00,36.00
+178,1058,2340586,GrandeREPAIR Leave-in Lash Conditioner,3,25.00,75.00
+179,1058,2126795,Aura Botanica Conditioner,3,40.00,120.00
+180,1058,1861426,Lingerie De Peau Natural Perfection Foundation SPF 20,1,63.00,63.00
+181,1059,1964840,Bloom Eau de Parfum For Her,1,100.00,100.00
+182,1059,1889336,Hair Sweet Hair Growth - Vegan Gummies,1,25.00,25.00
+183,1059,1963651,Ambient Lighting Blush Mini,2,24.00,48.00
+184,1060,1981943,Sunny Side Up,1,135.00,135.00
+185,1060,2265486,Power Couple Customizable Foundation Set,1,50.00,50.00
+186,1060,2190262,The CEO 360° Lightweight Powerhouse Hair Dryer,2,200.00,400.00
+187,1060,2128460,Nail Porn Nail Polish Duo,3,15.00,45.00
+188,1060,1782093,Hydrating Oil Stick,2,26.00,52.00
+189,1061,2309144,Creaseless Concealer Value Set,2,26.00,52.00
+190,1062,2140788,Hot Line Brush Tip Liquid Eyeliner - Waterpoof,2,14.00,28.00
+191,1062,2062503,Make-Up Removing Cleansing Oil,1,28.00,28.00
+192,1062,2149383,Color Enhancing Lip Scrub,2,10.00,20.00
+193,1062,2130201,Magnetic Palette,1,12.00,12.00
+194,1062,1033976,Foundation/Blush Brush No. 2,3,58.00,174.00
+195,1063,692467,Blinc Mascara,2,26.00,52.00
+196,1063,2206522,Gen Yellow Jelly Lip Balm + Nail Polish Duo,2,15.00,30.00
+197,1063,2075216,Facial Fuel Sunscreen Broad Spectrum SPF 20,3,35.00,105.00
+198,1063,2284164,The Regenerating Serum,3,365.00,1095.00
+199,1063,875773,Un Jardin sur le Nil Eau de Toilette,2,139.00,278.00
+200,1064,1956465,GrandeMASCARA Lash Boosting Mascara,1,25.00,25.00
+201,1065,1328038,MOISTURE BOUND Rejuvenating Eye Treatment Gel,3,85.00,255.00
+202,1065,2175115,Gentleman Givenchy Cologne,2,89.00,178.00
+203,1065,2329860,Gaiasilk Pink Candle,1,58.00,58.00
+204,1066,2147205,FIX Line Smoothing Device,3,149.00,447.00
+205,1067,2142628,Pedestal Cool Tones Gift Set,3,50.00,150.00
+206,1067,1694306,Terre d'Hermès Eau Très Fraîche Eau de Toilette,2,93.00,186.00
+207,1067,1704451,Eyeshadow Primer Potion - Anti-Aging Mini,3,13.00,39.00
+208,1067,1373299,Eye Contour Gel,1,43.00,43.00
+209,1068,1815224,Apple Cider Vinegar Leave-In Hair Therapy,3,30.00,90.00
+210,1068,2009504,Buff Blend Brush,1,25.00,25.00
+211,1068,2213411,Meadow Eau de Toilette Rollerball,2,29.00,58.00
+212,1068,2174001,Discovery Set,3,40.00,120.00
+213,1068,1851435,Amazonian Clay 12-Hour Blush,1,29.00,29.00
+214,1069,2197861,KERATINcaps Hair & Nails Dietary Supplement,2,24.00,48.00
+215,1070,2132348,Shade Variation Mask - Warm Chestnut Mini,3,18.00,54.00
+216,1070,2066546,Elite Mirror Linear 3 Brush,3,42.00,126.00
+217,1070,1788991,Sephora by Travalo Pocket Atomizer,1,17.00,17.00
+218,1071,1833565,Buriti Bronzer,3,28.00,84.00
+219,1071,1291269,Blush Brush,3,60.00,180.00
+220,1071,2083798,Blackhead Solutions Self-heating Blackhead Extractor,2,29.00,58.00
+221,1071,2328508,Man Wood Neroli Eau de Parfum,3,113.00,339.00
+222,1071,2352425,Clinique For Men™ Daily Age Repair,3,40.00,120.00
+223,1072,1148022,ProCurl Eyelash Curler,1,22.00,22.00
+224,1072,2027878,Bright Biotic™ Dark Spot Minimizing Serum,2,55.00,110.00
+225,1072,564260,Face Buff Energizing Scrub,2,18.00,36.00
+226,1072,1541622,Iconic Treatment-enriched Nail Polish,2,18.00,36.00
+227,1073,2058162,Potent-C™ Vitamin C Targeted Spot Brightener,1,58.00,58.00
+228,1073,2212629,Thirsty Weightless Hydrating Styling Serum,1,24.00,24.00
+229,1074,2314243,Truth Juice™ Daily Cleanser,1,28.00,28.00
+230,1074,1982479,Sinner Lipstick + Fragrance Mini Duo Set,3,25.00,75.00
+231,1074,2237725,REPLICA Memory Box,1,35.00,35.00
+232,1075,2073005,James,3,65.00,195.00
+233,1075,1965524,Powermatte Lip Pigment,1,26.00,26.00
+234,1075,1599877,Miss Dior Blooming Bouquet,3,85.00,255.00
+235,1076,2206191,Beauty Sleep Power Peel,3,129.00,387.00
+236,1076,2045094,Neroli Portofino Hand Cream,1,53.00,53.00
+237,1077,2173581,Powder Puff Setting Brush 170,1,34.00,34.00
+238,1077,2230506,Baddie Double Perks Rainbow Sheet Boob Mask,3,9.00,27.00
+239,1077,2291888,Best Life 2 Palette,3,49.00,147.00
+240,1077,1066729,Redness Solutions with Probiotic Technology Daily Relief Cream,1,49.50,49.50
+241,1077,1531086,Epic Moisture™ MP10™ Nourishing Oil,2,35.00,70.00
+242,1078,2314102,Hydra Zen Anti-Stress Glow Liquid Moisturizer,3,45.00,135.00
+243,1078,1201599,No Frizz Conditioner  Mini,2,12.00,24.00
+244,1079,1786797,The PROfessional Travel Makeup Case,1,100.00,100.00
+245,1079,2281038,Not A Hair & Body Mist,1,58.00,58.00
+246,1079,1521392,Pore Corrector Anti-Aging Primer,2,42.00,84.00
+247,1079,614800,Sugar Roll-on Deodorant Antiperspirant,2,20.00,40.00
+248,1079,2206159,Balancing Cleanser,3,44.00,132.00
+249,1080,2192821,Biba All Neutral Eyeshadow Palette,3,129.00,387.00
+250,1080,2056463,Super Fan Mascara,1,21.00,21.00
+251,1080,1966258,Lip Sleeping Mask,3,20.00,60.00
+252,1080,2123487,Hot Toddy Heat Protectant Mist,1,27.00,27.00
+253,1081,1934686,UncompliKated SPF 50 Soft Focus Makeup Setting Spray,1,38.00,38.00
+254,1082,1027572,Acne Solutions Cleansing Face and Body Soap,2,16.50,33.00
+255,1082,2255792,"""Un"" Cover-Up Cream Foundation",3,52.00,156.00
+256,1082,2325132,Genesis Strengthening Hair Mask,3,62.00,186.00
+257,1083,1897669,PRE:EMPT SERIES™ The Fixer Solid Oil Balm,1,38.00,38.00
+258,1084,1340694,Replacement Facial Brush Head,3,27.00,81.00
+259,1084,1957109,Self Tan Express Bronzing Face Sheet Mask,3,9.00,27.00
+260,1084,2130433,Current Crush: Glitter Gel,2,20.00,40.00
+261,1084,1869015,CC+ Cream Illumination with SPF 50+,1,39.50,39.50
+262,1085,2082287,Original Queenie™ Firm Hold Hairspray,2,30.00,60.00
+263,1085,2161958,De-Puffing Rose Quartz Facial Roller Mini,3,25.00,75.00
+264,1086,2229250,Lipstick,2,19.00,38.00
+265,1087,1808955,Hydrating Hair Treatment Mask,1,18.00,18.00
+266,1087,1350966,Supreme Cream Triple Cushion™ Shave Lather Mini,2,13.00,26.00
+267,1087,2335230,Clean Line Liquid Eyeliner,1,28.00,28.00
+268,1087,2278232,Elite Black Palm Brush Mini,3,55.00,165.00
+269,1088,2227312,GrandeLASH-MD Lash Enhancing Serum Mini,1,34.00,34.00
+270,1088,2240166,Mini Youthquake Hydra-full Retexturizing Gel Crème Moisturizer,3,21.00,63.00
+271,1088,2045698,L'ABSOLU Gloss,1,26.00,26.00
+272,1089,1954544,Deep-Cleaning Brush and Sponge Shampoo,3,15.00,45.00
+273,1089,2269462,Body Cleanser,2,28.00,56.00
+274,1089,1880814,Mighty Mini Jet Set Kit,3,80.00,240.00
+275,1090,2132306,Dry Shampoo with Oat Milk Duo,1,20.00,20.00
+276,1090,683490,Rosebud Salve,3,7.00,21.00
+277,1091,2302487,Mineralist Hydra-Smoothing Lipstick,1,20.00,20.00
+278,1091,2320141,Voulez-Vous Coucher Avec Moi,3,240.00,720.00
+279,1091,2300663,Immortelle Precious Cream,1,65.00,65.00
+280,1091,2106151,Make My Day Activated Mask,1,9.99,9.99
+281,1092,2320216,J'adore Hair Mist,2,57.00,114.00
+282,1092,77776,ETERNITY,3,73.00,219.00
+283,1092,2087534,Then & Now Eyeshadow Palette - Cheers to 20 Years Collection,2,59.00,118.00
+284,1092,2217396,Great Brow Basics Pencil & Gel Set,2,36.00,72.00
+285,1092,2312312,MTHRSHP Sublime: Golden Opulence Eyeshadow Palette,3,65.00,195.00
+286,1093,1705961,Seaberry Nourishing Hand Cream,3,23.00,69.00
+287,1094,2129450,Thickening Dryspun Volume Texture Spray,2,31.00,62.00
+288,1094,1066711,Redness Solutions Soothing Cleanser,1,24.00,24.00
+289,1094,2337574,Oil-Infused Lip Tint - Laguna Collection,2,26.00,52.00
+290,1094,1931419,Detail Oriented Sponge,3,12.00,36.00
+291,1095,2015824,Cleansing Wipes - Cucumber - Anti-fatigue,3,8.00,24.00
+292,1096,2182640,GinZing™ Refreshing Eye Cream to Brighten and Depuff Mini,3,25.00,75.00
+293,1097,2132165,Treatment Lotion Hydrating Mask,2,30.00,60.00
+294,1097,2177350,MOSCHINO TOY 2,2,76.00,152.00
+295,1098,2273191,Lash Blowout Mascara,1,25.00,25.00
+296,1098,1078138,Diorshow Black Out Waterproof Mascara,3,29.50,88.50
+297,1099,2309250,SEA Surfer Curl™ Volumizing Mascara Mini,2,12.00,24.00
+298,1099,2305019,Face Glow Cream Shimmer,2,38.00,76.00
+299,1099,1708668,Silk Bloom Restorative Shampoo- For Damaged Hair,3,49.00,147.00
+300,1100,2213353,Meadow Eau de Toilette,2,78.00,156.00
+301,1100,1902394,Açai Body Power Cream Mini,3,20.00,60.00
+302,1100,2277952,Rose Brush Set,2,42.00,84.00
+303,1100,563338,Light Blue Eau de Toilette,3,104.00,312.00
+304,1100,2204147,Sunless Tan Luminizing Body Serum,2,48.00,96.00
+305,1101,1507680,Moroccan Rose Otto Ultra-Moisture Body Oil,2,68.00,136.00
+306,1101,2255263,Get Over Zit,2,29.00,58.00
+307,1101,2028629,LUNA™ fofo,3,89.00,267.00
+308,1101,2034775,Ultra HD Underpainting Color Correction Palette,3,42.00,126.00
+309,1101,1931427,Total Coverage Sponge,1,14.00,14.00
+310,1102,1270099,Mending Shampoo,2,31.00,62.00
+311,1102,1822352,Angled Brow Brush & Spoolie,2,20.00,40.00
+312,1102,2166221,Miu Miu Twist Eau de Parfum Travel Spray,1,32.00,32.00
+313,1103,2125706,High Potency Classics: Hyaluronic Intensive Moisturizer,2,69.00,138.00
+314,1103,1775451,Air Blush Soft Glow Duo,1,42.00,42.00
+315,1103,2283729,CC+ Cream Oil-Free Matte with SPF 40 Mini,2,15.50,31.00
+316,1103,2191815,Kitten Mini Crush on Blush - Highlighter + Blush Duo,1,22.00,22.00
+317,1103,2325140,Genesis Strengthening Blow Dry Primer,3,37.00,111.00
+318,1104,2244564,Hot Lips Lipstick 2,1,37.00,37.00
+319,1104,1723832,Dermask Micro Jet Clearing Solution™,1,9.00,9.00
+320,1104,2194298,Microneedling Tool 2.0 Roller Head Twin Pack,2,50.00,100.00
+321,1104,2125904,Vitamin C Ester Photo-Brightening Moisturizer SPF 30,2,69.00,138.00
+322,1104,2183515,Perfectionist Pro Instant Resurfacing Peel,1,78.00,78.00
+323,1105,1659465,Clay Pot Waterproof Liner,1,21.00,21.00
+324,1106,1573062,Pitera™ Essence Set,2,99.00,198.00
+325,1107,1371533,Dry Erase® Ultra-Calming Face Cream,3,38.00,114.00
+326,1107,47860,Rinse-Off Foaming Cleanser,3,22.00,66.00
+327,1108,1830439,Wave Spray Mini,1,12.00,12.00
+328,1108,2141984,Mini Watermelon Brightening Serum,1,18.00,18.00
+329,1109,1555895,Noir After Shave Balm,1,55.00,55.00
+330,1109,2259125,Peony & Blush Suede Diffuser,1,98.00,98.00
+331,1109,1318658,Pore Refining Solutions Correcting Serum,2,49.00,98.00
+332,1109,2272839,SUPER ELIXIR Greens Pineapple and Lime 300g Refill,3,80.00,240.00
+333,1109,1984996,Ghost Shampoo™,3,18.00,54.00
+334,1110,2052330,Dolce Garden,3,122.00,366.00
+335,1111,2284982,Amor Eterno Eyeshadow Palette,3,58.00,174.00
+336,1111,2042026,Un.Done Volume and Matte Texture Spray Mini,2,10.00,20.00
+337,1111,2220697,Gucci Guity Cologne Eau de Toilette Pour Homme,1,76.00,76.00
+338,1111,2278158,Mini Liquid Glass Radiance Serum,2,22.00,44.00
+339,1111,2142545,Gilt Pomader Hearth Candle,2,198.00,396.00
+340,1112,1536309,158 Double Ended Sculpting Brush,1,53.00,53.00
+341,1112,2322436,Make Them Gel-ous Wavy Cleanse & Condition Liter Kit,3,92.00,276.00
+342,1112,2223980,Sound Sleep Cocoon Night Gel-Cream,2,82.00,164.00
+343,1112,2210375,Replenishing Multi-Acid Peel,1,65.00,65.00
+344,1112,1737907,PMD Replacement Discs,1,20.00,20.00
+345,1113,2015477,Cleopatra Candle,3,42.00,126.00
+346,1113,2188845,Agave+ Pre-Makeup Vegan Lip Serum,1,24.00,24.00
+347,1113,2262400,Wild Seed Firming Serum,1,74.00,74.00
+348,1113,2278737,+Retinol Vitamin C Moisturizer,1,90.00,90.00
+349,1114,2135879,MicroLiner Ink Eyeliner,1,22.00,22.00
+350,1114,1666676,Mascara Volume Effet Faux Cils,1,29.00,29.00
+351,1115,1841543,Illuminating Anti-Aging Moisturizer,1,85.00,85.00
+352,1115,2070118,Mini Cleansing Wipes - Watermelon - Hydrating,1,3.00,3.00
+353,1115,1592831,Acne Solutions™ Clinical Clearing Gel,2,27.00,54.00
+354,1115,1605666,High Performance Continuous Moisture Eye Cream,1,40.00,40.00
+355,1116,1968247,High Impact Lash Elevating Mascara,3,19.50,58.50
+356,1116,1789635,Better Than Sex Mascara Mini,1,13.00,13.00
+357,1116,2291136,Bloomstay Vitalizing Water,1,75.00,75.00
+358,1117,2346187,Vinoperfect Brightening Moisturizer with Niacinamide,3,59.00,177.00
+359,1117,2126969,Elixir Ultime Mask,2,62.00,124.00
+360,1117,1170687,Unconditional Love Firming Body Emulsion,2,40.00,80.00
+361,1117,2313062,Be Radiant Regimen Discovery Set,2,80.00,160.00
+362,1117,2210409,Hydrating Toner,1,35.00,35.00
+363,1118,2132330,Shade Variation Mask - Baby Blonde Mini,1,18.00,18.00
+364,1118,1295765,Redness Solutions Instant Relief Mineral Pressed Powder,3,34.50,103.50
+365,1118,2288066,Kahlana False Lashes,3,19.00,57.00
+366,1119,1530534,Smooth Finish Foundation Powder,1,48.00,48.00
+367,1119,2117265,Pencil Sharpener,2,7.00,14.00
+368,1120,1796143,Eau de néroli doré Eau de Cologne,3,131.00,393.00
+369,1120,2016483,Original Skin™ Cleansing Makeup Removing Jelly with Willowherb,3,24.00,72.00
+370,1120,1499177,Vanille Insensée Cologne Absolue Pure Perfume ,1,140.00,140.00
+371,1120,2099927,’REPLICA’ Flower Market Travel Spray,2,30.00,60.00
+372,1121,1932391,The Treatment Lotion,2,155.00,310.00
+373,1121,2296697,Collagen POP + Vitamin C Dissolvable Tablets,3,12.00,36.00
+374,1121,2144467,"Mini Candle Trio - French Cade, Goji & Lychee",3,24.00,72.00
+375,1122,1892157,Prep-N-Glow™ Cloths,1,20.00,20.00
+376,1122,1892314,Time Retreat Eye Treatment,3,75.00,225.00
+377,1122,2340446,Diamond Bomb All-Over Diamond Veil,3,39.00,117.00
+378,1123,1693423,Renewed Hope in A Jar SPF 30 Moisturizer,2,39.00,78.00
+379,1123,1899228,Vitamin C+ Collagen Brighten & Firm Eye Cream,3,65.00,195.00
+380,1123,1895697,Blow Dry Brush,2,18.00,36.00
+381,1124,1965706,KENZO World Silky Body Mist,1,40.00,40.00
+382,1124,1787589,Matte Perfection Powder Foundation,3,20.00,60.00
+383,1124,2234623,Kibosh Weightless Foaming Cleanser,3,25.00,75.00
+384,1125,2005684,Permagel Ultra Lip Pencil,3,28.00,84.00
+385,1126,2053023,Eucalyptus Stretch Mark Minimizer,2,48.00,96.00
+386,1126,2045698,L'ABSOLU Gloss,1,26.00,26.00
+387,1126,1780667,Eye Opening Mascara,3,31.00,93.00
+388,1126,1983212,Advanced Night Repair Eye Concentrate Matrix,2,70.00,140.00
+389,1127,2199479,Bye Bye Pores Blush,3,26.00,78.00
+390,1127,2254894,V Shaping Lift Serum,1,81.00,81.00
+391,1127,1946961,Lime Basil & Mandarin Hand Soap & Body Wash,2,42.00,84.00
+392,1128,2183945,Cranberry Eyeshadow Palette,1,48.00,48.00
+393,1129,2005973,English Oak & Redcurrant Cologne,2,140.00,280.00
+394,1130,2006112,Prada Candy Hair Mist,2,50.00,100.00
+395,1130,2291458,Kitsch X Justine Marjan Rhinestone Snap Clips Set,3,29.00,87.00
+396,1131,886267,Take The Day Off Cleansing Balm,3,30.00,90.00
+397,1131,2288462,Rose Gold Palette,2,59.00,118.00
+398,1131,1005727,Cleopatra,3,76.00,228.00
+399,1131,1239599,Amazonian Clay Matte Waterproof Bronzer,2,30.00,60.00
+400,1131,353508,Convertible Color,1,25.00,25.00
+401,1132,2249308,Mémoire d'une Odeur Eau de Parfum Rollerball,1,34.00,34.00
+402,1132,2087047,Instant Masks,3,8.00,24.00
+403,1133,2311926,Sunkissed Hibiscus,2,74.00,148.00
+404,1133,1873397,Rrose Eau de Parfum,3,100.00,300.00
+405,1133,564294,Line Smoother Oil-Free Moisturizer,1,32.00,32.00
+406,1134,1648310,Cream Lip + Cheek Pencil,1,26.00,26.00
+407,1134,2169092,Ultra HD Invisible Cover Cream Foundation Palette,2,110.00,220.00
+408,1135,1914019,L’Atelier de Givenchy Ambre Tigré,1,235.00,235.00
+409,1135,1653096,Stella Rollerball,2,27.00,54.00
+410,1135,1686419,The True Cream Moisturizing Bomb,1,38.00,38.00
+411,1135,2231371,Marbled Metals Eyeshadow,1,24.00,24.00
+412,1136,2221893,Tantour Contour & Bronzer Cream,2,30.00,60.00
+413,1136,1773142,Reserve - Amber Saffron,1,98.00,98.00
+414,1136,2254860,Reserve - Skin Hair Mist,1,38.00,38.00
+415,1136,2230142,Antisocial Overnight Bond-Building Dry Hair Mask,3,34.00,102.00
+416,1137,1856335,Water Blend Face & Body Foundation,1,43.00,43.00
+417,1137,1965664,Nirvana Amethyst,3,85.00,255.00
+418,1138,2270007,Enzyme Cleanser,1,75.00,75.00
+419,1139,2288942,Screen Time Hydrating Mist,2,29.00,58.00
+420,1139,2248300,Vice Lip Chemistry Lip Stain,3,22.00,66.00
+421,1140,2101228,Sephora PRO Pigment Palette Whimsical,1,20.00,20.00
+422,1140,2113447,Sandara Eau de Parfum,1,96.00,96.00
+423,1140,2266708,Avocado Melt Retinol Eye Sleeping Mask,3,42.00,126.00
+424,1140,1889351,PRO Contour Sweep Brush #97,3,34.00,102.00
+425,1141,1067792,The Volume Mascara,2,28.00,56.00
+426,1142,1262575,Eyelash Adhesive,3,9.00,27.00
+427,1142,2045763,"Twirl Trio Interchangeable Clip Curling Iron Set: 1”, 1.25”, 1.5”",2,325.00,650.00
+428,1143,2205417,Bum Bum Jet Set,2,25.00,50.00
+429,1143,2258507,Sugar Strawberry Exfoliating Face Wash Mini,2,15.00,30.00
+430,1143,2113546,De-Puffing Jade Facial Roller Mini,1,20.00,20.00
+431,1143,1800135,Shine On Lip Screen Broad Spectrum SPF 50,2,22.00,44.00
+432,1144,1727205,Round The Clock Intense™ Cream-Glide Eyeliner,3,17.00,51.00
+433,1144,2191955,Exposed Cheek Palette,3,59.00,177.00
+434,1144,1799022,Gradual Tan Everyday Tinted Body Lotion,1,30.00,30.00
+435,1144,2081735,Frizzy Logic™ Shine Serum,1,30.00,30.00
+436,1144,640979,Hand Creams,2,12.00,24.00
+437,1145,1990233,Convertible Power Base ,3,100.00,300.00
+438,1146,1692110,Clay Pomade,1,23.00,23.00
+439,1147,2305480,"Cheeks Stars Reunion Tour: Blush, Bronzer & Highlighter Palette",3,60.00,180.00
+440,1147,2203016,Crushed Amethyst Exfoliating Body Polish,2,44.00,88.00
+441,1147,2038297,Candy Sugar Pop Rollerball,3,30.00,90.00
+442,1148,1873330,Tinted & Cooling Eye Primer,2,14.00,28.00
+443,1148,1912757,Florence Hair Fragrance,1,34.00,34.00
+444,1148,2216489,Rouge Essentiel Silky Crème Lipstick,1,32.00,32.00
+445,1148,2310027,Rouge à Lèvres Voile Sheer Lipstick,2,42.00,84.00
+446,1148,1309608,Facial Radiance Pads,3,34.00,102.00
+447,1149,2351971,Green Tea Glow & Hydration Set,2,140.00,280.00
+448,1149,2071132,Rose Quartz Illuminating Body Oil,3,48.00,144.00
+449,1150,2223089,Born This Way Super Coverage Multi-Use Sculpting Concealer,2,29.00,58.00
+450,1150,2309243,SEA Surfer Curl™ Volumizing Mascara,3,23.00,69.00
+451,1150,2347680,PLAY! by Sephora: Beauty For Self-Care,3,10.00,30.00
+452,1150,2158350,Coconut Shower Oil,1,28.00,28.00
+453,1150,2247922,All Hours Longwear Natural Matte Foundation,1,54.00,54.00
+454,1151,2183515,Perfectionist Pro Instant Resurfacing Peel,3,78.00,234.00
+455,1151,2078509,Listen Hard Girl Neon Lip Paint,2,10.00,20.00
+456,1152,1954817,Normalizing Shampoo,2,29.00,58.00
+457,1152,1669027,Step 1 Skin Equalizer - Mattifying Primer,1,37.00,37.00
+458,1152,2316081,Y Eau Fraiche,2,77.00,154.00
+459,1152,2027670,Vanish™ Flash Highlighting Stick,1,42.00,42.00
+460,1152,1946698,Orange Blossom Cologne,3,140.00,420.00
+461,1153,2175404,Original Skin™ Retexturizing Mask with Rose Clay Mini,1,13.00,13.00
+462,1153,2164168,Hold it Together: Alligator Jaw Clips,1,10.00,10.00
+463,1153,2211571,Turmeric Brightening Moisturizer ,3,12.99,38.97
+464,1153,2345676,Moondust Glitter Liquid Face & Body Illuminizer,1,29.00,29.00
+465,1153,1507615,Urban Environment Tinted UV Protector Broad Spectrum SPF 43,3,35.00,105.00
+466,1154,1352533,Lip Gloss,3,29.00,87.00
+467,1154,1773415,Bb. Curl (Style) Defining Creme ,2,31.00,62.00
+468,1154,2238277,Big Chill™ Stress Management Supplement,2,20.00,40.00
+469,1154,2317949,Blackberry Rose Oud Tin Candle,1,16.00,16.00
+470,1155,1982057,The Moisturizing Matte Lotion,1,285.00,285.00
+471,1155,2234425,Hemp Cleansing Wipes,1,8.00,8.00
+472,1155,2205383,My Sol Stick SPF 50,3,26.00,78.00
+473,1155,1572445,Pure Argan Milk™ Intensive Hydrating Treatment,1,56.00,56.00
+474,1155,2121903,Lip Lock Priming Balm,3,47.00,141.00
+475,1156,2221331,Body Brush,1,35.00,35.00
+476,1156,2350494,PLAY! by Sephora: Stress-Free Beauty,3,10.00,30.00
+477,1157,1819556,Polo Blue Eau de Parfum,3,77.00,231.00
+478,1158,2232239,Capture Youth Age-Delay Progressive Peeling Crème,1,95.00,95.00
+479,1158,1288448,Skin Foundation SPF 15,2,50.00,100.00
+480,1158,1524073,Umbrian Clay Pore Purifying Face Exfoliator,3,33.00,99.00
+481,1159,1589126,Poudre Première Mat & Translucent-Finish Loose Powder,3,58.00,174.00
+482,1159,2206589,Say It Jelly Shot,2,10.00,20.00
+483,1159,1739192,Power Couple: Lactic Acid and Retinol Kit,1,82.00,82.00
+484,1159,2194314,Ice Roller,1,30.00,30.00
+485,1160,2057990,Hydra Life Balancing Hydration 2 in 1 Sorbet Water,1,43.00,43.00
+486,1161,1877174,Pro Light Fusion Highlighter,2,39.00,78.00
+487,1161,2252815,Ban Brassiness Mini Transformation Kit,1,18.00,18.00
+488,1161,2227312,GrandeLASH-MD Lash Enhancing Serum Mini,1,34.00,34.00
+489,1161,2021772,Refresh and Prep Lip Scrubber,1,9.00,9.00
+490,1161,2336204,True Textures Perfect Coil Oil Gel,1,24.00,24.00
+491,1162,1999614,Dry Texture Spray,1,28.00,28.00
+492,1162,2029270,Sephora Stands On The Go Multitasker Retractable Brush,1,24.00,24.00
+493,1163,1536465,226 Medium Eye Shader Brush,1,25.00,25.00
+494,1163,2276632,New Year’s Perfume Sampler Set,3,68.00,204.00
+495,1164,2259901,Witch Hazel & Rosewater Toner,1,14.00,14.00
+496,1164,2067809,Fairy Bomb Glittering Pom Pom,2,42.00,84.00
+497,1164,1918275,Lip Liner,3,29.00,87.00
+498,1164,2258127,Wax Poetic Texturizing Wax Spray,2,26.00,52.00
+499,1165,2075646,Byron 2-in-1 Mask + Scrub,1,30.00,30.00
+500,1165,1802123,Texturizing Hair Spray,1,26.00,26.00
+501,1165,1284629,ExfoliKate® Intensive Pore Exfoliating Treatment Mini,1,24.00,24.00
+502,1165,2045201,SKIN FEELS GOOD Skin Nourishing Foundation,2,35.00,70.00
+503,1165,1240092,Pre-Shave Oil - Lavender,2,25.00,50.00
+504,1166,1842582,Urban Moisture Hydro-Nourishing Conditioner,1,59.00,59.00
+505,1166,1578699,DIPBROW™ Pomade,3,21.00,63.00
+506,1166,1775006,Tartelette™ In Bloom Clay Eyeshadow Palette,1,39.00,39.00
+507,1166,2216489,Rouge Essentiel Silky Crème Lipstick,1,32.00,32.00
+508,1167,2202380,Wood Sage & Sea Salt/ Peony & Blush Suede Mini Set,2,45.00,90.00
+509,1167,2015683,Blast: Infrared Hair Dryer,1,105.00,105.00
+510,1168,2185932,Grande Pro Volume 2 Eyeshadow Palette ,1,175.00,175.00
+511,1168,2059608,Diamond Glow Powder,2,27.00,54.00
+512,1168,1540392,Repairative Anti-Aging Moisturizer,1,116.00,116.00
+513,1169,1610252,CANDY Rollerball,1,30.00,30.00
+514,1169,1918119,Gilded Fox ,3,77.00,231.00
+515,1169,2059038,Self Tan Purity Bronzing Water Mousse,3,42.00,126.00
+516,1169,2156693,Calendula Herbal Extract Alcohol Free Toner Mini,3,23.00,69.00
+517,1169,2245124,Magic Vanish Color Corrector,2,32.00,64.00
+518,1170,2308211,Luxury Eyeshadow Palette - Eye Color Magic Collection,3,53.00,159.00
+519,1170,2046654,Charcoal Spot Corrector,3,28.00,84.00
+520,1170,1833573,Master Mixer,3,38.00,114.00
+521,1170,2099901,Mon Paris Couture Eau de Parfum,1,97.00,97.00
+522,1170,2262467,Pure Brightening Sleeping Mask,2,55.00,110.00
+523,1171,1669340,Cleansing Oil Conditioner,1,59.00,59.00
+524,1171,2300671,Immortelle Precious Essential Face Mist,1,22.00,22.00
+525,1172,2203834,KUSH Lash Primer,1,24.00,24.00
+526,1172,2262186,Youth or Dare Multi-Acid & C-Serum Mini,2,19.00,38.00
+527,1172,1677137,Acne Solutions™ Cleansing Gel,2,22.00,44.00
+528,1173,2140366,CAVIAR Anti-Aging® Infinite Color Hold Dual-Use Serum,2,34.00,68.00
+529,1173,2127090,Discipline Cream for Curly Hair,2,32.00,64.00
+530,1173,1895861,Bb. sumogel,3,29.00,87.00
+531,1173,407304,Purity Made Simple Cleanser,3,24.00,72.00
+532,1174,2266385,& Sleeping Beauty Purifying Mousse - Pink Clay Sleep Mask,1,43.00,43.00
+533,1174,1820745,BROWVO! Conditioning Primer Nutrient Rich Eyebrow Primer,2,28.00,56.00
+534,1175,2320489,Polo Deep Blue Parfum,1,105.00,105.00
+535,1176,1359850,Fluid Master Primer,1,42.00,42.00
+536,1176,1565944,Oud Wood Shower Gel,1,70.00,70.00
+537,1176,1968247,High Impact Lash Elevating Mascara,1,19.50,19.50
+538,1176,1954882,Thickening Conditioner,1,33.00,33.00
+539,1177,2056075,Dr. Andrew Weil For Origins™ Mega-Mushroom Relief & Resilience Advanced Face Serum,2,57.00,114.00
+540,1177,1965524,Powermatte Lip Pigment,3,26.00,78.00
+541,1178,2170892,Emergency Blemish Relief,1,20.00,20.00
+542,1179,1694041,Color Lustre Brilliant Glaze Treatment- For Color Treated Hair,2,69.00,138.00
+543,1179,2209518,CARAT FACE,1,220.00,220.00
+544,1179,1856491,MMMM…,2,135.00,270.00
+545,1179,1685858,Seaberry Restorative Body Cream ,1,28.00,28.00
+546,1179,1989805,"""Close-Shavers"" Squadron™ Ultimate Brushless Shave Cream",1,18.00,18.00
+547,1180,2189231,Bb. Curl Luminous Oil Spray,2,34.00,68.00
+548,1180,2117893,Beauty Amplifier Hydrating Face Primer,2,16.00,32.00
+549,1181,2317303,Brazilian Joia Strengthening + Smoothing Shampoo + Conditioner Set,1,45.00,45.00
+550,1181,2255503,AA (Alguronic Acid) Barrier Serum,3,85.00,255.00
+551,1181,2353225,DRx Blemish Solutions™ Clarifying Mask with Colloidal Sulfur,2,28.00,56.00
+552,1181,2113538,De-Puffing Rose Quartz Facial Roller,1,38.00,38.00
+553,1181,2046605,Bright On Massage-Activated Vitamin C Mask,2,38.00,76.00
+554,1182,2329159,PLAY Antioxidant Mist SPF 30 with Vitamin C,2,21.00,42.00
+555,1182,2057032,No. 2 Citrus Rhapsody Toner Mist,2,36.00,72.00
+556,1182,1490101,Mega-Rich™ Shampoo,1,18.00,18.00
+557,1182,2156610,Pretty Rich Diamond Light Eyeshadow Palette,2,49.00,98.00
+558,1182,2320893,Rose Deep Hydration Skincare Set,1,65.00,65.00
+559,1183,1771260,Silk Pillowcase - Standard/Queen,2,89.00,178.00
+560,1183,1755016,Sleep Tight Firming Night Balm,1,48.00,48.00
+561,1183,1976562,Deluxe Replica Coffret Set,3,50.00,150.00
+562,1183,513234,Hoola Matte Bronzer,2,30.00,60.00
+563,1183,2118867,No. 4 Bond Maintenance™ Shampoo,2,28.00,56.00
+564,1184,1592856,Acne Solutions™ Clinical Clearing Gel Mini,2,18.00,36.00
+565,1184,2274694,Lip Fetish Lip Balm,2,38.00,76.00
+566,1184,2233245,KP Bump Eraser Body Scrub with 10% AHA,1,28.00,28.00
+567,1184,1151026,Superbalm Moisturizing Gloss,1,18.50,18.50
+568,1184,1872902,Shower Gel,2,30.00,60.00
+569,1185,2062990,ELEVATE Advanced Retinol Serum,3,98.00,294.00
+570,1185,1445634,Retractable Kabuki Brush,1,56.00,56.00
+571,1185,1704444,Eyeshadow Primer Potion - Original Mini,1,13.00,13.00
+572,1186,1869502,Moroccanoil Treatment Light Mini,1,15.00,15.00
+573,1186,2261477,No Puff Zone Hydrating Hemp Hydrogel Under Eye Mask,3,9.00,27.00
+574,1186,1862929,Bio-Performance LiftDynamic Eye Treatment,2,75.00,150.00
+575,1187,1638212,Triple Sec 3-in-1 Finishing Spray,2,26.00,52.00
+576,1188,2339000,Mini Full Shampoo,3,15.00,45.00
+577,1188,2001576,Liquid Matte Lipstick,1,20.00,20.00
+578,1188,2255578,Clear Skin Days by Sephora Collection Clarifying Toner,3,10.00,30.00
+579,1189,1820372,FLEXIBLE HOLD HAIRSPRAY Touchable Finishing Styler,2,25.00,50.00
+580,1189,1988591,Ultra Facial Oil-Free Toner,3,17.00,51.00
+581,1190,1851559,Hair Repair,2,36.00,72.00
+582,1190,2081644,O&M Original Detox™ Shampoo,1,32.00,32.00
+583,1190,1813757,Lip Color Sheer,2,55.00,110.00
+584,1190,2266385,& Sleeping Beauty Purifying Mousse - Pink Clay Sleep Mask,2,43.00,86.00
+585,1191,2282382,Clarifying Detox Mask with Green Tea + 3% Sulfur,2,75.00,150.00
+586,1191,2127546,Specifique Shampoo for Thinning Hair,3,35.00,105.00
+587,1191,1932367,The Cleansing Foam,3,95.00,285.00
+588,1191,2206191,Beauty Sleep Power Peel,1,129.00,129.00
+589,1191,2241115,Luxury CBD Beauty Serum,1,125.00,125.00
+590,1192,1935501,Blush Duo Mini,1,24.00,24.00
+591,1192,1734920,Noir Pour Femme,2,128.00,256.00
+592,1192,2353068,Abeille Royale Anti-Aging Eye Cream,3,105.00,315.00
+593,1192,2155497,Kinetin+ Hydrating Eye Cream,1,65.00,65.00
+594,1193,2073104,SEA Mermaid Skin Hyaluronic H2O Serum,2,42.00,84.00
+595,1193,2052504,Vita Rejuvenating Shampoo,1,49.00,49.00
+596,1193,1670827,My Burberry Shower Oil,1,60.00,60.00
+597,1193,2176642,ClearCalm Non-Drying Acne Treatment Gel,3,20.00,60.00
+598,1193,1953173,Tory Burch Bel Azur Rollerball,3,30.00,90.00
+599,1194,1891373,Glitter & Glow Liquid Eye Shadow,2,24.00,48.00
+600,1194,2305134,Brow Styler Eyebrow Pencil & Powder Duo,2,34.00,68.00
+601,1195,420570,J'adore Eau de Parfum,3,105.00,315.00
+602,1195,1723360,Gel Lab Pro - Nail Base Coat and Top Coat Set,3,45.00,135.00
+603,1196,1666023,Phenomen’Eyes Mascara,1,32.00,32.00
+604,1196,2048841,Rise + Shine Gentle Cleanser,1,26.00,26.00
+605,1196,2349736,Pitera Power Kit,1,110.00,110.00
+606,1197,1989763,Facial Fuel Energizing Tonic For Men,2,18.00,36.00
+607,1197,1949221,BROWVO! Conditioning Primer Nutrient Rich Eyebrow Primer Mini,2,14.00,28.00
+608,1197,1328046,MOISTURE BOUND Rejuvenating Crème,1,150.00,150.00
+609,1197,2197747,Le Monochromatique Eyeshadow and Highlighter,1,25.00,25.00
+610,1197,2267797,Sauvage Parfum,2,150.00,300.00
+611,1198,1734466,Aquatic Mint Toothpaste,2,10.50,21.00
+612,1199,1780857,Art Stick,2,29.00,58.00
+613,1199,2220853,Clear and Cover Acne Treatment Cream Concealer with 2% Salicylic Acid,2,14.00,28.00
+614,1199,2211167,Rose Deep Hydration Sleeping Mask,1,50.00,50.00
+615,1199,2147205,FIX Line Smoothing Device,3,149.00,447.00
+616,1199,2040962,Radiance Foaming Milk Cleanser,3,19.00,57.00
+617,1200,2113421,Claremont Candle,2,68.00,136.00
+618,1200,2117984,Blur + Set Matte Loose Setting Powder,3,29.00,87.00
+619,1200,1954858,Colour Protect Shampoo,1,29.00,29.00
+620,1200,2226777,Signature Brow Precision Pencil,2,22.00,44.00
+621,1201,1942945,Oud Al Sahraa,1,88.00,88.00
+622,1201,2138378,HONEYMOON GLOW AHA Resurfacing Night Serum with Hydrating Honey + Gentle Flower Acids,1,58.00,58.00
+623,1201,1140839,Shaving Cream - Sandalwood,2,25.00,50.00
+624,1201,1652155,Rouge Louboutin,3,50.00,150.00
+625,1201,2310472,Feline Flick Volume 2 Liquid Eyeliner,3,30.00,90.00
+626,1202,1998301,Waterburst™ Hydrated Glow Moisturizer,3,52.00,156.00
+627,1202,2337483,Bronzer Powder,1,38.00,38.00
+628,1202,2007300,Cold Plasma+ Eye,3,110.00,330.00
+629,1202,2211563,Hemp Oil Moisturizer,2,12.99,25.98
+630,1203,1852425,Contour & Highlight Stick,1,25.00,25.00
+631,1203,2199974,Color Haze Multi-Use Pigment,1,32.00,32.00
+632,1203,1457662,Ultra Precision Cuticle Nipper,2,35.00,70.00
+633,1203,1961507,Primed & Peachy Cooling Matte Perfecting Primer – Peaches and Cream Collection,3,34.00,102.00
+634,1203,2210334,Prebiotic 3-in-1 MultiMist,2,32.00,64.00
+635,1204,2008738,Spirit Dust®,2,38.00,76.00
+636,1204,2081784,Surf Bomb™ Sea Spray,3,28.00,84.00
+637,1204,2140333,CAVIAR Anti-Aging® Replenishing Moisture Leave-In Smoothing Gelee,2,30.00,60.00
+638,1204,2323970,Glow Babies Set,1,29.00,29.00
+639,1204,1441146,Aqua Brow,1,23.00,23.00
+640,1205,2358380,Lip Color Lipstick,3,55.00,165.00
+641,1205,2077527,Youthful-Looking Skin Duo for Face + Eyes,2,149.00,298.00
+642,1206,2015378,Virgin Marula Antioxidant Face Oil Mini,3,40.00,120.00
+643,1206,2018984,Banana Bright Eye Crème,1,39.00,39.00
+644,1206,1934686,UncompliKated SPF 50 Soft Focus Makeup Setting Spray,1,38.00,38.00
+645,1206,2277689,Helios Professional Hairdryer,3,249.00,747.00
+646,1206,2031367,"""Buffet""",3,14.80,44.40
+647,1207,1675834,Perfect Hair Day® Night Cap Overnight Perfector,3,29.00,87.00
+648,1207,1401280,Trésor Midnight Rose,3,65.00,195.00
+649,1207,1876549,Tarteist™ PRO Amazonian Clay Palette ,3,49.00,147.00
+650,1208,1782101,Sunshine Oil,1,38.00,38.00
+651,1208,2050367,Dior Buffing Brush,2,49.50,99.00
+652,1209,1766930,Lippe Balm,3,18.00,54.00
+653,1209,1956218,Prep-N-Glow™ Cloths Mini,1,10.00,10.00
+654,1209,2276491,Fermented Soybean Firming Energy Essence,3,39.00,117.00
+655,1209,2328508,Man Wood Neroli Eau de Parfum,2,113.00,226.00
+656,1210,2215952,Barrier+ Triple Lipid-Hyaluronate Serum,3,50.00,150.00
+657,1210,2253755,Clear 1-Drawer Makeup Organizer,1,22.00,22.00
+658,1210,2062404,"Mini Candle Trio - Panjore Lychee, Japanese Plum Bloom, Goji & Tarocco Orange",2,24.00,48.00
+659,1210,1765692,My Burberry Eau de Toilette Rollerball,3,30.00,90.00
+660,1211,2030310,Extra Volume Shampoo,2,24.00,48.00
+661,1211,2041572,Metallist Liquid Foil & Glitter Eye Shadow Duo,2,25.00,50.00
+662,1211,1923549,GLOWSETTER™ Makeup Setting Spray,1,32.00,32.00
+663,1211,1579218,Invisible Pressed Setting Powder,2,39.00,78.00
+664,1212,1946649,Mimosa & Cardamom Cologne,1,140.00,140.00
+665,1212,1912153,The POREfessional: Matte Rescue Invisible Finish Mattifying Gel Mini,2,13.00,26.00
+666,1212,1651694,Resurgence® Age–Balancing Moisture Broad Spectrum SPF 30,2,74.00,148.00
+667,1213,1913706,Soleil Blanc Body Oil,3,75.00,225.00
+668,1213,1475904,for her Rollerball,3,29.00,87.00
+669,1214,2070795,CoQ-10 Toner,2,34.00,68.00
+670,1214,1869734,The Etherealist Foundation,2,58.00,116.00
+671,1214,2269447,Clearing Solutions Starter Kit,2,29.00,58.00
+672,1214,2198208,Mon Paris Florale Eau de Parfum,1,74.00,74.00
+673,1214,1778950,Ferulic + Retinol Wrinkle Recovery Overnight Serum,2,88.00,176.00
+674,1215,1787290,SinglePass Compact Travel Styling Flat Iron with Cap (White & Rose Gold),2,89.00,178.00
+675,1215,2274967,4.5% Retinol Night Treatment,1,105.00,105.00
+676,1215,2139467,Mood Balm Color Changing Lip Moisturizer,2,14.00,28.00
+677,1215,2125839,No:Rinse Micellar Cleansing Treatment,1,45.00,45.00
+678,1216,1490093,Mega-Rich™ Body Lotion,1,18.00,18.00
+679,1216,1611359,Acne Solutions Clinical Clearing Kit,2,28.00,56.00
+680,1216,1898063,Pre-Curved Blowdry Hairbrush 12 Rows,2,103.00,206.00
+681,1217,1916535,Plantscription™ Powerful Lifting Concentrate,1,65.00,65.00
+682,1217,1639483,Fresh Cream,2,42.00,84.00
+683,1217,2313625,SUPER ELIXIR Greens Lemon and Ginger 300g Refill,1,80.00,80.00
+684,1217,2321594,Defense Refresh (Re)setting Mist SPF 40,2,30.00,60.00
+685,1217,2149813,Melting Shower Jelly - Surprise Flowers,1,10.00,10.00
+686,1218,1820265,ULTRA DEFINING GEL Strong Hold No-Crunch Styler Mini,1,10.00,10.00
+687,1218,2287910,Sephora Collection x OLLY: Bedtime Beauty,1,15.00,15.00
+688,1218,1662071,LE STYLO WATERPROOF - Long Lasting Eyeliner,1,27.00,27.00
+689,1218,2305522,Double the Precision Ultra-Fine Brow Defining Pencil Duo,1,24.00,24.00
+690,1219,2113538,De-Puffing Rose Quartz Facial Roller,2,38.00,76.00
+691,1219,1734649,Charcoal Face Wash,1,22.00,22.00
+692,1219,2008696,Brain Dust®,1,38.00,38.00
+693,1219,2016087,Restore Shampoo Mini,1,13.00,13.00
+694,1220,2129468,Thickening Dryspun Volume Texture Spray Mini,2,15.00,30.00
+695,1220,2201002,Nutritive 8H Magic Night Serum,2,55.00,110.00
+696,1220,1957570,Crema Nuda Supreme Glow Reviving Tinted Moisturizer,3,122.00,366.00
+697,1220,1873397,Rrose Eau de Parfum,1,100.00,100.00
+698,1220,2276061,Red Edition Eyeshadow Palette,1,90.00,90.00
+699,1221,2249274,Clémentine California Dressed Up Set,2,135.00,270.00
+700,1221,1841493,Strong Hairspray,2,18.00,36.00
+701,1221,2293801,John Varvatos x Nick Jonas Silver Edition Eau de Toilette,1,94.00,94.00
+702,1221,1725639,Classic False Lashes,2,20.00,40.00
+703,1221,2320943,Mini Masking Kit Gift Set,3,29.00,87.00
+704,1222,1851781,Intensive Hair Oil,2,53.00,106.00
+705,1222,2178747,Clémentine Hollywood Candle,1,75.00,75.00
+706,1222,1895739,The Tiny Tress Press,3,49.00,147.00
+707,1223,2267714,Frizz Control Stars Hair Discipline Travel Trio,3,45.00,135.00
+708,1224,1531086,Epic Moisture™ MP10™ Nourishing Oil,1,35.00,35.00
+709,1224,2116341,Airbrush Flawless Finish Setting Powder,1,45.00,45.00
+710,1224,1448653,Ultimate Revival Cream,2,385.00,770.00
+711,1224,50823,PLATINUM ÉGOÏSTE Eau de Toilette,3,75.00,225.00
+712,1224,2209906,Matte Velvet Skin Blurring Powder Foundation,1,38.00,38.00
+713,1225,2278232,Elite Black Palm Brush Mini,1,55.00,55.00
+714,1225,1723360,Gel Lab Pro - Nail Base Coat and Top Coat Set,3,45.00,135.00
+715,1225,2234110,Benefiance Wrinkle Smoothing Day Cream SPF 23,1,70.00,70.00
+716,1226,2107977,Peach Lip Scrub - Peaches and Cream Collection,3,18.00,54.00
+717,1226,1834183,Lip Injection Extreme Lip Plumper Mini,2,15.00,30.00
+718,1226,2191559,Capri Diffuser,2,35.00,70.00
+719,1226,2241958,Well Spray Ingestible Probiotic & Inner Beauty Support,3,29.00,87.00
+720,1227,2094779,Amazonian Clay Full Coverage Foundation SPF 15,2,39.00,78.00
+721,1227,2108827,Dragon Fruit Brightening Superfruit Mask,3,27.00,81.00
+722,1227,2252971,Changemaker Flexible Coverage Pressed Powder,2,36.00,72.00
+723,1227,1831395,Excessive Lash Arresting Volume Mascara,1,25.00,25.00
+724,1227,1564285,Classic - Skin Rollerball,1,24.00,24.00
+725,1228,1809409,Broad Spectrum SPF 30 Mineral Sunscreen Lotion for Body,3,32.00,96.00
+726,1228,2282408,GENIUS Collagen Calming Relief,1,58.00,58.00
+727,1228,2124030,The Contour Book Volume 3,1,59.00,59.00
+728,1228,2159093,Cold Plasma Plus+ Mini Power Duo,2,34.00,68.00
+729,1228,1772383,CAVIAR Anti-Aging® Replenishing Moisture Conditioner,2,52.00,104.00
+730,1229,241653,Lip Conditioner,1,12.00,12.00
+731,1229,2190171,High Tide Deep Waver,1,120.00,120.00
+732,1229,2320935,Sugar On-the-Go Lip Kit Gift Set,3,25.00,75.00
+733,1229,1449115,Jasmin Rouge,1,240.00,240.00
+734,1229,1449099,Champaca Absolute,3,240.00,720.00
+735,1230,1932474,The Body Crème,2,275.00,550.00
+736,1230,2118685,Original Skin™ Matte Moisturizer with Willowherb Mini,1,20.50,20.50
+737,1230,2140358,CAVIAR Anti-Aging® Infinite Color Hold Conditioner,2,34.00,68.00
+738,1230,2032142,Creme de Corps Nourishing Dry Body Oil,1,35.00,35.00
+739,1231,2083269,Ultimate Reset Conditioner,3,59.00,177.00
+740,1231,1919729,Volupté Tint-in-Balm,3,34.00,102.00
+741,1232,1823095,PERFECT Clarifying Pore Corrector Mask,1,55.00,55.00
+742,1233,1872217,Detangling Brush,2,18.00,36.00
+743,1233,2050243,Diorshow On Stage Liquid Eyeliner,3,30.50,91.50
+744,1234,2208411,Squalane + Tea Tree Balancing Oil,1,49.00,49.00
+745,1235,2266260,ICE Ceramide Moisturizing Cream,1,65.00,65.00
+746,1236,1775006,Tartelette™ In Bloom Clay Eyeshadow Palette,2,39.00,78.00
+747,1236,2103315,Fresh Pressed Clinical™ Daily + Overnight Boosters with Pure Vitamin C 10% + A (Retinol),3,39.50,118.50
+748,1237,1352533,Lip Gloss,1,29.00,29.00
+749,1237,873133,Polo Black Deodorant,3,23.00,69.00
+750,1237,2307775,Diamond Bomb Baby Mini Lip Gloss and Highlighter Set,1,25.00,25.00
+751,1237,2202497,Reset Sealing Hair Mist,2,18.00,36.00
+752,1238,2352508,Perfectly Happy Set,1,55.00,55.00
+753,1238,2222875,Tan Bronze & Glow Palette,3,55.00,165.00
+754,1238,2349587,Mini Cream Skin Toner & Moisturizer,2,15.00,30.00
+755,1238,1880814,Mighty Mini Jet Set Kit,3,80.00,240.00
+756,1239,2251635,Eyelash Curler,2,30.00,60.00
+757,1240,2201002,Nutritive 8H Magic Night Serum,3,55.00,165.00
+758,1240,2203958,Ultra Repair® Hydrating Serum,1,38.00,38.00
+759,1240,2242741,beautyblender® joy,2,20.00,40.00
+760,1241,2308559,Buffing Foundation Brush 112,1,43.00,43.00
+761,1241,2225613,High Pigment Pearl Lip Gloss,2,17.00,34.00
+762,1241,1904259,CC+ Cream with SPF 50+ Mini,1,15.50,15.50
+763,1242,1523182,Eau de mandarine ambrée Eau de Cologne,3,131.00,393.00
+764,1242,2305456,Roller Liner Double Liner Deal Value Set,1,22.00,22.00
+765,1242,2197275,Foundcealer Multi-Tasking Sponge,2,16.00,32.00
+766,1242,1520329,Smoky Extravagant Mascara,1,24.00,24.00
+767,1243,2060259,Multi-Vitamin Infusion Oil,1,73.00,73.00
+768,1243,1989433,Sunflower Color Preserving Shampoo,1,20.00,20.00
+769,1244,2295756,GloPRO® Microneedling Starter Set 8-Piece AM+PM Routine,1,199.00,199.00
+770,1244,2012243,SLEEP OIL Rejuvenating Miracle Tanning Oil,3,49.00,147.00
+771,1244,2355931,Superhero No-Tug Gel Eyeliner,1,22.00,22.00
+772,1244,1585546,Perfect Hair Day Shampoo,3,28.00,84.00
+773,1245,2288462,Rose Gold Palette,2,59.00,118.00
+774,1245,2089308,Skin Love Glow Elixir,1,48.00,48.00
+775,1246,764183,HYPNÔSE - Custom Volume Mascara,2,27.50,55.00
+776,1247,1567643,Future Solution LX Superior Radiance Serum,3,225.00,675.00
+777,1247,1990175,Cascading Waves Reversed Tapered Interchangeable Styling Wand,2,95.00,190.00
+778,1247,2336154,25 Miracle Cream,2,22.00,44.00
+779,1247,1585256,Argan Daily Moisturizer SPF 47 ,1,34.00,34.00
+780,1248,786871,Antiperspirant-Deodorant Stick,2,15.00,30.00
+781,1248,1704402,Eyeshadow Primer Potion - Original,2,24.00,48.00
+782,1249,1931237,Easy Lash Collection,2,18.00,36.00
+783,1250,614800,Sugar Roll-on Deodorant Antiperspirant,2,20.00,40.00
+784,1251,2308443,Reboot Active Care Revitalizing Foundation,2,39.00,78.00
+785,1251,2110708,Purifying Mud Mask: Clear & Mattify,2,16.00,32.00
+786,1251,273433,ALLURE HOMME Eau de Toilette,2,75.00,150.00
+787,1252,2035053,Plus Size Volume & Body Mousse,3,25.00,75.00
+788,1252,2254720,Black Lotus Eau De Parfum Travel Spray,3,28.00,84.00
+789,1253,1806553,Sweet Peach Eyeshadow Palette,2,49.00,98.00
+790,1254,2262376,Alpine Berry Water Toner,3,35.00,105.00
+791,1254,2333029,Resistance Shampoo for Damaged Hair Mini,2,17.00,34.00
+792,1254,2191062,Body Moisturizer,1,24.00,24.00
+793,1255,1910868,Eyebrow Shadow Mono,1,22.00,22.00
+794,1255,2216760,Mr. Right 5-Piece Eye Shadow Brush Set,3,45.00,135.00
+795,1255,2290203,PRO Blush Brush #96,1,30.00,30.00
+796,1255,2283927,Straightforward Time-Saving Blow Dry Oil,2,39.00,78.00
+797,1256,2111904,Clinique For Men Super Energizer™ Anti-Fatigue Depuffing Eye Gel,1,33.00,33.00
+798,1256,1659077,Waterlily Sun,2,130.00,260.00
+799,1256,1585942,BROWFOOD Phyto-Medic Eyebrow Enhancer,2,88.00,176.00
+800,1256,2163442,Clinique iD™:  Moisturizer + Concentrate for Irritation,2,39.00,78.00
+801,1256,2189249,Bb. Curl (Style) Anti-Humidity Gel-Oil,1,30.00,30.00
+802,1257,1802099,Hair Oil,1,28.00,28.00
+803,1258,2070852,Banish Stick,3,28.00,84.00
+804,1258,1989755,Facial Fuel Energizing Scrub,3,20.00,60.00
+805,1258,2349868,Mascara L'Obscur,3,35.00,105.00
+806,1259,1821974,The Pure Powder Glow Blush ,2,37.00,74.00
+807,1259,1007723,Black Orchid,1,128.00,128.00
+808,1260,2200962,GrapheneMX™ Professional Dryer,1,299.00,299.00
+809,1260,2274959,Plant Stem Cell Day Cream SPF 30,3,75.00,225.00
+810,1260,2321693,Citron de Vigne Bath & Shower Gel,3,23.00,69.00
+811,1260,2182111,DIPBROW® Gel,2,18.00,36.00
+812,1261,2336253,True Textures Moroccan Clay Steam Hair Mask,2,34.00,68.00
+813,1262,1528728,Get Smooth Duo,2,10.00,20.00
+814,1262,2329142,Flowerbomb Midnight Travel Spray,3,30.00,90.00
+815,1262,2229839,Noni Bright Vitamin C Serum,1,68.00,68.00
+816,1263,2020121,Brazilian Touch Hand Cream,1,15.00,15.00
+817,1263,2273639,Lip Sleeping Mask Limited Edition,3,20.00,60.00
+818,1264,2345015,Hydrating Fruity Face Set,3,39.00,117.00
+819,1264,2338416,Wild Rose Brightening Absolute Oil,1,54.00,54.00
+820,1264,2085975,Multitask. Leave-In Lotion Mini,3,14.00,42.00
+821,1264,2082774,Firming Sleeping Cream,2,17.00,34.00
+822,1264,2262319,Chamomile Micellar Cleansing Water,2,32.00,64.00
+823,1265,2284941,Boosted Contouring Retinol Eye Balm,1,215.00,215.00
+824,1265,1737899,Ultimate Miracle Worker Night,2,80.00,160.00
+825,1265,2254720,Black Lotus Eau De Parfum Travel Spray,1,28.00,28.00
+826,1265,2204105,Sunless Tan Firming Lotion,1,46.00,46.00
+827,1265,1958917,Lip Strobe Metallic Gloss,2,18.00,36.00
+828,1266,2089316,Skin Love Glow Glaze Stick,1,28.00,28.00
+829,1266,2116382,Beach Lip & Cheek Stick,1,45.00,45.00
+830,1267,2344521,Dis-A-Pore Beauty Balm SPF 50+,3,36.00,108.00
+831,1267,2199651,Terracotta Bronzing Face Palette,3,71.00,213.00
+832,1268,1567643,Future Solution LX Superior Radiance Serum,3,225.00,675.00
+833,1268,2138006,Water Drench® Hyaluronic Micro-Bubbling Cloud Mask,3,52.00,156.00
+834,1268,1352194,Alpha Beta® Extra Strength Daily Peel Mini,1,17.00,17.00
+835,1268,2211746,SuperHair™ Daily Hair Nutrition,1,60.00,60.00
+836,1269,2310530,Homme Eau de Toilette,2,75.00,150.00
+837,1269,1852409,Stick Foundation,2,25.00,50.00
+838,1269,2056216,Luxe Face Brush Set,1,54.00,54.00
+839,1269,2318699,White Suede,2,240.00,480.00
+840,1269,1978774,Natural Brightening Eye Primer,2,24.00,48.00
+841,1270,2126001,Advanced Retinol Treatment,1,95.00,95.00
+842,1270,2308302,Light Velvet Air Shine-Control Refreshing Spray Mini,2,14.00,28.00
+843,1270,2309292,SEA Breezy Blender Cream Bronzer Brush,3,29.00,87.00
+844,1270,1815224,Apple Cider Vinegar Leave-In Hair Therapy,3,30.00,90.00
+845,1270,1946961,Lime Basil & Mandarin Hand Soap & Body Wash,1,42.00,42.00
+846,1271,1758556,Belle de Jour Angel Eyes White Lotus Care,1,71.00,71.00
+847,1271,2034734,Ultra HD Soft Light Liquid Highlighter,1,29.00,29.00
+848,1272,2202950,Almond Shower Shake,3,25.00,75.00
+849,1272,2260651,Mr. Perfect Foundation Brush,3,34.00,102.00
+850,1272,1927052,Complexion: Uncomplicated Brush Set,3,45.00,135.00
+851,1273,1976356,Sky di Gioia Rollerball,2,28.00,56.00
+852,1274,2264893,Urban Hero Eau de Parfum,1,98.00,98.00
+853,1274,2139350,On-The-Go Glam Eye Set,2,25.00,50.00
+854,1274,1447416,Stainless Steel Slant Tweezer,2,23.00,46.00
+855,1274,2222909,Arancia di Capri Spray Body Lotion,1,55.00,55.00
+856,1275,2319333,Retinol Youth Renewal Night Cream,2,82.00,164.00
+857,1276,2137230,Obsessions Eyeshadow Palette,3,27.00,81.00
+858,1276,2263515,GLO Lit™ Teeth Whitening Vials 7 Pack + Lip Care,1,49.00,49.00
+859,1277,2317667,Viva la Juicy Set,2,100.00,200.00
+860,1277,2271492,Guava Blossom Mercury Candle,1,40.00,40.00
+861,1277,2262491,Sugar Apple Seed Sheet Mask Firming,3,6.00,18.00
+862,1277,1662709,"DayWear Advanced Multi-Protection Anti-Oxidant Creme, Normal/Combination Mini",3,34.00,102.00
+863,1278,2334951,Clean Line Gel Eyeliner,2,26.00,52.00
+864,1278,2033314,Red Roses Body Crème,3,84.00,252.00
+865,1278,1257419,Crushed Cabernet Scrub,3,38.00,114.00
+866,1278,2243715,Blu Mediterraneo Cipresso di Toscana Travel Spray,3,70.00,210.00
+867,1279,2221026,#Eyestories Eyeshadow Palette,1,10.00,10.00
+868,1279,1679273,JuJu Exfoliating Bar,1,28.00,28.00
+869,1279,1929553,Glow Cream Highlighting Primer,3,42.00,126.00
+870,1279,2186823,SEA Drink of H2O Hydrating Boost Moisturizer Mini,2,14.00,28.00
+871,1279,2074482,Healthy + Strong Mini Transformation Kit,1,18.00,18.00
+872,1280,1730571,Blonde Ale Brightening Shampoo,3,28.00,84.00
+873,1280,2335511,No Makeup Easy Rinse Makeup-Removing Cleanser,3,35.00,105.00
+874,1280,1169770,Citron de Vigne Oval Soap,1,15.00,15.00
+875,1280,2340396,Micro Essence Skin Activating Treatment Lotion Fresh with Sakura Ferment,2,120.00,240.00
+876,1281,2325181,"Skin Therapy Ultra-Rich CBD Body Butter for Dry, Dehydrated Skin",2,38.00,76.00
+877,1281,2320059,Lavender & Musk Scent Surround™ Diffuser,1,102.00,102.00
+878,1282,2172625,AHA + BHA + PHA Brightening Peel Pads,3,24.00,72.00
+879,1283,1926369,Vitamin C Glow Moisturizer,2,42.00,84.00
+880,1283,2230829,the original beautyblender® ,1,20.00,20.00
+881,1284,2042836,Invincible Setting Powder SPF 45,3,30.00,90.00
+882,1284,2329563,MOSCHINO TOY BOY Travel Spray,1,30.00,30.00
+883,1284,2157683,Eye Love Eyeshadow Palette,3,14.00,42.00
+884,1284,2258838,No. 06 Neige de Printemps Candle,2,34.00,68.00
+885,1284,2107852,Translucent Pressed Setting Powder,2,39.00,78.00
+886,1285,2087245,Cosmic Maracuja Concentrated Face Balm,1,42.00,42.00
+887,1285,2186906,Scalp Massager,1,10.00,10.00
+888,1285,1987635,Eye Defining Pen,2,59.00,118.00
+889,1285,1427533,La Petite Robe Noire,3,100.00,300.00
+890,1285,2189975,Solstice Eyeshadow Palette,3,58.00,174.00
+891,1286,2027829,Disco Queen Holographic Highlighter Powder,2,29.00,58.00
+892,1286,1507615,Urban Environment Tinted UV Protector Broad Spectrum SPF 43,1,35.00,35.00
+893,1286,1858133,Deep Euphoria Rollerball,3,26.00,78.00
+894,1286,2277200,Refresh Dry Shampoo,3,32.00,96.00
+895,1287,2062982,Purity Made Simple Micellar Cleansing Water,2,22.00,44.00
+896,1287,1922483,GALifornia Blush,1,30.00,30.00
+897,1287,2351377,Ignite Liquified Light Highlighter - Limited Edition,2,38.00,76.00
+898,1287,2062933,pores no more® Vacuum Cleaner® Pore Purifying Mask,3,42.00,126.00
+899,1287,1673482,Relevée Lash Curler,3,34.00,102.00
+900,1288,2044162,Essential Energy Moisturizing Gel Cream,3,48.00,144.00
+901,1289,2291433,Kitsch X Justine Marjan Rhinestone VIBES Bobby Pin,1,29.00,29.00
+902,1289,1929132,Pink Perfect Pore Minimizing Primer,2,39.00,78.00
+903,1289,373894,Max Sheer All Day Moisture Defense Lotion SPF 30 Sunscreen Lotion,2,42.00,84.00
+904,1289,2287910,Sephora Collection x OLLY: Bedtime Beauty,1,15.00,15.00
+905,1289,2106169,Call It A Night Activated Mask,2,9.99,19.98
+906,1290,1977115,Bb. While You Sleep Overnight Damage Repair Masque,3,49.00,147.00
+907,1290,1910447,Truth™ On the Glow Cleansing Cloths,3,15.00,45.00
+908,1291,1898758,Fresh Pressed Daily Booster with Pure Vitamin C 10%,2,20.00,40.00
+909,1291,1890904,The Essence Plumping Skin Softener,3,95.00,285.00
+910,1291,2015824,Cleansing Wipes - Cucumber - Anti-fatigue,1,8.00,8.00
+911,1292,1967587,N°5 Eau de Parfum Twist & Spray Gift Set,3,172.00,516.00
+912,1292,1567205,Skin Rescue Deep Cleanser With Red Clay,2,24.00,48.00
+913,1292,2268431,Pro Filt'r Mattifying Primer,1,32.00,32.00
+914,1292,1585561,Tory Burch Rollerball,2,30.00,60.00
+915,1293,1941756,C.E.O. Vitamin C Rich Hydration Cream,3,22.00,66.00
+916,1293,1829563,Pep-Start 2-in-1 Exfoliating Cleanser,1,19.50,19.50
+917,1293,2048825,Eye Sleeping Mask,2,34.00,68.00
+918,1294,2094977,Princess Eau de Parfum,1,135.00,135.00
+919,1294,2139251,Glam & Glow Liquid Lights Vault,2,235.00,470.00
+920,1294,2069193,Bust Your Brass Violet Leave-In Treatment,1,25.00,25.00
+921,1294,2290971,Pillowtalk Poet Travel Spray,3,27.00,81.00
+922,1295,2249407,Daisy Eau So Fresh Daze,1,100.00,100.00
+923,1295,1658434,Needles No More™ Wrinkle Smoothing Cream,1,89.00,89.00
+924,1295,2052876,Luxe Silk False Lash,1,20.00,20.00
+925,1295,1820349,BEAUTIFUL MESS™ Curl Sculpting Pomade,3,20.00,60.00
+926,1296,1979632,Power Diva Pro Style Dryer,1,150.00,150.00
+927,1296,2272540,Wanderess™ Rush Eyeshadow Palette,3,25.00,75.00
+928,1297,2127546,Specifique Shampoo for Thinning Hair,3,35.00,105.00
+929,1297,2310027,Rouge à Lèvres Voile Sheer Lipstick,2,42.00,84.00
+930,1297,2025328,Watermelon + AHA Glow Sleeping Mask Mini,3,22.00,66.00
+931,1298,1628767,CC Cream Daily Correct Broad Spectrum SPF 35 Sunscreen,2,36.00,72.00
+932,1298,654798,Essential-C Cleanser,3,40.00,120.00
+933,1298,2265528,Rouge Dior Ultra Rouge Lipstick,1,38.00,38.00
+934,1298,2303287,Confession™ Ultra Slim High Intensity Lipstick Refill,1,22.00,22.00
+935,1299,1940113,Royal Rose Eau de Parfum,1,130.00,130.00
+936,1299,1874429,Balmy Days,3,26.00,78.00
+937,1299,2190247,Illuminati Diamond Ceramic Styler,2,120.00,240.00
+938,1299,1560879,Cucumber Gel Mask Extreme Detoxifying Hydrator,1,55.00,55.00
+939,1299,2217396,Great Brow Basics Pencil & Gel Set,3,36.00,108.00
+940,1300,1161736,Treatment Toner ,2,50.00,100.00
+941,1300,1707231,Extra Repair Moisture Cream,1,102.00,102.00
+942,1300,2189843,Overnight Conditioning & Repairing Lip Mask,3,20.00,60.00
+943,1300,2346203,Caudalie Favorites Set,3,46.00,138.00
+944,1300,1626555,Pink Perfection Mini Slant Tweezer,3,14.00,42.00

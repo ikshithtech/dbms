@@ -1,0 +1,24 @@
+import pandas as pd
+
+def main():
+    # 1. Read your CSV (must be in the same DBMS folder)
+    df = pd.read_csv("sephora_website_dataset.csv")
+
+    # 2. Keep only the columns the frontend needs
+    subset = df[[
+        "id",
+        "brand",
+        "category",
+        "name",
+        "price",
+        "rating",
+        "number_of_reviews"
+    ]]
+
+    # 3. Save as JSON array next to index.html
+    subset.to_json("products.json", orient="records")
+
+    print("Saved products.json with", len(subset), "products")
+
+if __name__ == "__main__":
+    main()

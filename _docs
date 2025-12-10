@@ -1,0 +1,350 @@
+# 🎯 Quick Reference - myBeauty API
+
+## 🚀 Quick Start Commands
+
+```bash
+# 1. Test database connection
+npm test
+
+# 2. Import CSV data to MySQL
+npm run import
+
+# 3. Start server
+npm start
+```
+
+## 🔌 API Endpoints Reference
+
+### Products
+
+| Method | Endpoint | Description | Example |
+|--------|----------|-------------|---------|
+| GET | `/api/products` | Get all products | `curl http://localhost:3000/api/products` |
+| GET | `/api/products/:id` | Get product by ID | `curl http://localhost:3000/api/products/2179869` |
+| GET | `/api/products/category/:category` | Filter by category | `curl http://localhost:3000/api/products/category/Makeup` |
+| GET | `/api/products/search/:query` | Search products | `curl http://localhost:3000/api/products/search/mascara` |
+
+### Customers
+
+| Method | Endpoint | Description | Request Body |
+|--------|----------|-------------|--------------|
+| GET | `/api/customers` | Get all customers | - |
+| GET | `/api/customers/:id` | Get customer by ID | - |
+| POST | `/api/customers` | Create customer (signup) | `{ name, email, phone, city, state, pincode }` |
+| POST | `/api/customers/login` | Customer login | `{ email }` |
+
+### Orders
+
+| Method | Endpoint | Description | Request Body |
+|--------|----------|-------------|--------------|
+| GET | `/api/orders` | Get all orders | - |
+| GET | `/api/orders/customer/:customerId` | Get customer's orders | - |
+| GET | `/api/orders/:orderId/details` | Get order with items | - |
+| POST | `/api/orders` | Create new order | See below |
+
+### Order Items
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/order-items/:orderId` | Get items for an order |
+
+## 📝 Request Examples
+
+### Create Customer (Signup)
+```bash
+curl -X POST http://localhost:3000/api/customers \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "1234567890",
+    "city": "New York",
+    "state": "NY",
+    "pincode": "10001"
+  }'
+```
+
+**Response:**
+```json
+{
+  "message": "Customer created successfully",
+  "customer_id": 101
+}
+```
+
+### Login
+```bash
+curl -X POST http://localhost:3000/api/customers/login \
+  -H "Content-Type: application/json" \
+  -d '{ "email": "john@example.com" }'
+```
+
+**Response:**
+```json
+{
+  "customer_id": 101,
+  "name": "John Doe",
+  "email": "john@example.com",
+  "phone": "1234567890",
+  "city": "New York",
+  "state": "NY",
+  "pincode": "10001",
+  "registration_date": "2024-12-08T13:06:23.000Z"
+}
+```
+
+### Place Order
+```bash
+curl -X POST http://localhost:3000/api/orders \
+  -H "Content-Type: application/json" \
+  -d '{
+    "customer_id": 1,
+    "payment_method": "card",
+    "delivery_speed": "instant",
+    "items": [
+      {
+        "product_id": 2179869,
+        "product_name": "Lock-It Powder Foundation",
+        "quantity": 2,
+        "unit_price": 37.00
+      },
+      {
+        "product_id": 1520329,
+        "product_name": "Smoky Extravagant Mascara",
+        "quantity": 1,
+        "unit_price": 24.00
+      }
+    ]
+  }'
+```
+
+**Response:**
+```json
+{
+  "message": "Order placed successfully",
+  "order_id": 1001,
+  "total_amount": 98.00
+}
+```
+
+### Get Order Details
+```bash
+curl http://localhost:3000/api/orders/1001/details
+```
+
+**Response:**
+```json
+{
+  "order": {
+    "order_id": 1001,
+    "customer_id": 1,
+    "order_date": "2024-12-08T13:10:00.000Z",
+    "total_amount": 98.00,
+    "payment_method": "card",
+    "delivery_speed": "instant",
+    "status": "pending"
+  },
+  "items": [
+    {
+      "order_item_id": 1,
+      "order_id": 1001,
+      "product_id": 2179869,
+      "product_name": "Lock-It Powder Foundation",
+      "quantity": 2,
+      "unit_price": 37.00,
+      "total_line_price": 74.00
+    },
+    {
+      "order_item_id": 2,
+      "order_id": 1001,
+      "product_id": 1520329,
+      "product_name": "Smoky Extravagant Mascara",
+      "quantity": 1,
+      "unit_price": 24.00,
+      "total_line_price": 24.00
+    }
+  ]
+}
+```
+
+## 💾 Database Queries
+
+### Common MySQL Queries
+
+```sql
+-- View all products
+SELECT * FROM products LIMIT 10;
+
+-- Search products by name
+SELECT * FROM products 
+WHERE product_name LIKE '%mascara%' 
+LIMIT 10;
+
+-- Get products by category
+SELECT * FROM products 
+WHERE category = 'Makeup' 
+ORDER BY price DESC 
+LIMIT 10;
+
+-- Get customer orders
+SELECT 
+    o.order_id,
+    o.order_date,
+    o.total_amount,
+    o.status,
+    COUNT(oi.order_item_id) as item_count
+FROM orders o
+LEFT JOIN order_items oi ON o.order_id = oi.order_id
+WHERE o.customer_id = 1
+GROUP BY o.order_id
+ORDER BY o.order_date DESC;
+
+-- Get top selling products
+SELECT 
+    p.product_name,
+    p.brand,
+    SUM(oi.quantity) as total_sold,
+    SUM(oi.total_line_price) as total_revenue
+FROM products p
+JOIN order_items oi ON p.product_id = oi.product_id
+GROUP BY p.product_id
+ORDER BY total_sold DESC
+LIMIT 10;
+
+-- Get order details with customer info
+SELECT 
+    o.order_id,
+    c.name as customer_name,
+    c.email,
+    o.order_date,
+    o.total_amount,
+    oi.product_name,
+    oi.quantity,
+    oi.unit_price
+FROM orders o
+JOIN customers c ON o.customer_id = c.customer_id
+JOIN order_items oi ON o.order_id = oi.order_id
+WHERE o.order_id = 1001;
+```
+
+## 🔧 Configuration
+
+### Update MySQL Password
+
+Edit these 3 files with your MySQL password:
+
+1. **server.js** (line 20)
+2. **testConnection.js** (line 8)
+3. **import-data.js** (line 10)
+
+```javascript
+password: 'YOUR_MYSQL_PASSWORD',
+```
+
+### Change Server Port
+
+Edit **server.js** (line 7):
+```javascript
+const PORT = 3001; // Change to any available port
+```
+
+## 📊 Database Schema Quick View
+
+```
+customers
+├── customer_id (PK)
+├── name
+├── email (UNIQUE)
+├── phone
+├── city
+├── state
+├── pincode
+└── registration_date
+
+products
+├── product_id (PK)
+├── brand
+├── category
+├── product_name
+├── price
+├── rating
+└── number_of_reviews
+
+orders
+├── order_id (PK)
+├── customer_id (FK → customers)
+├── order_date
+├── total_amount
+├── payment_method
+├── delivery_speed
+└── status
+
+order_items
+├── order_item_id (PK)
+├── order_id (FK → orders)
+├── product_id (FK → products)
+├── product_name
+├── quantity
+├── unit_price
+└── total_line_price
+```
+
+## 🎨 Frontend Integration
+
+### Update shop.html to use MySQL API
+
+**Find this code** (around line 742):
+```javascript
+function loadProducts() {
+  fetch('products.json')
+```
+
+**Replace with:**
+```javascript
+function loadProducts() {
+  fetch('http://localhost:3000/api/products')
+```
+
+### Update index.html for authentication
+
+**Add to signup form handler:**
+```javascript
+fetch('http://localhost:3000/api/customers', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    name: signupName.value,
+    email: signupEmail.value,
+    // ... other fields
+  })
+})
+```
+
+## 🚨 Error Codes
+
+| Code | Meaning | Solution |
+|------|---------|----------|
+| 500 | Internal Server Error | Check server logs |
+| 404 | Not Found | Verify ID/route exists |
+| 400 | Bad Request | Check request body |
+| ER_DUP_ENTRY | Duplicate email | Use different email |
+
+## 📱 Test URLs
+
+- Homepage: http://localhost:3000
+- Shop: http://localhost:3000/shop.html
+- Products API: http://localhost:3000/api/products
+- Search: http://localhost:3000/api/products/search/lipstick
+- Categories: http://localhost:3000/api/products/category/Skincare
+
+## 💡 Tips
+
+- Always start with `npm test` to verify connection
+- Use `npm run import` only once (or it will duplicate data)
+- Check server logs for detailed error messages
+- Use MySQL Workbench for visual database management
+- Test APIs with browser or Postman before integrating
+
+---
+
+**Quick Help:** If stuck, check SETUP.md or README.md for detailed guides!
