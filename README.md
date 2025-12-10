@@ -295,8 +295,7 @@ This is a student project. Feel free to use it as a reference for your own learn
 
 ## 📧 Contact
 
-For questions or issues, please create an issue in the repository.
+For questions or issues, please mail me -> ikshithcollege@gmail.com.
 
----
+Thank you!!
 
-**Happy Coding! 🚀**
